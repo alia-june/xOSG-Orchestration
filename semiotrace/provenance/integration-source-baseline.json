@@ -1,0 +1,63 @@
+{
+  "recorded_at": "2026-11-28",
+  "release": "SemioTrace v0.2.4",
+  "production_scope": "Approved isolated integration of ssmi.lexical-evidence/0.1 as an optional post-interpretation stage.",
+  "ssmi_source": {
+    "path": "../release_v0_2_3",
+    "modification_status": "READ_ONLY_NOT_MODIFIED",
+    "files": [
+      {"path": "engine/minimal_interpreter.py", "bytes": 42604, "sha256": "ae3a0f18ec27b9747ebea8e023c292dedd5dd481ec1d4500c4ed1e983746873b"},
+      {"path": "engine/trace.py", "bytes": 16325, "sha256": "e875ae2ea8edb8a5efced83840c17629a4848bfd26321fa08b9899828f982704"},
+      {"path": "runner/run_validation.py", "bytes": 26696, "sha256": "4e3bfb27c97ba4573541f81ebb52076612e19a2fc59bf0f1c4f851f9ef30702f"},
+      {"path": "schemas/candidate-result.schema.json", "bytes": 1819, "sha256": "982be1ae46443aa5775d2f7540654bf046d7f1429f476c53caf3ddd5c31288a2"},
+      {"path": "schemas/interpretation.schema.json", "bytes": 9630, "sha256": "a4e2d05b20389a5aae7c9fe421adce46571c5d4b5d23572a9a9c86c4c11d4a90"}
+    ],
+    "fixture_inventory": {
+      "total": 94,
+      "sym": 38,
+      "wb": 44,
+      "nfx": 12,
+      "aggregate_method": "SHA-256 of UTF-8 sorted filename|file_sha256 lines joined by LF without trailing LF",
+      "aggregate_sha256": "2f20fd2f442783b49dc794f5e2a877a23f1c776273dc2ce5be5b70a56391c95a"
+    },
+    "locked_benchmark_boundary": {
+      "original_sym_wb_passed": 82,
+      "original_sym_wb_failed": 0,
+      "nfx_passed": 0,
+      "nfx_failed": 12
+    }
+  },
+  "adapter_source": {
+    "path": "../ssmi_lexical_evidence_adapter_v0_1",
+    "contract_id": "ssmi.lexical-evidence/0.1",
+    "modification_status": "READ_ONLY_NOT_MODIFIED",
+    "files": [
+      {"path": "adapter/__init__.py", "bytes": 342, "sha256": "4a6c36fc7e859412332847eb15f01bc123298728fc23ff8068ac1ea5d629b835"},
+      {"path": "adapter/lexical_evidence_adapter.py", "bytes": 21373, "sha256": "c8e9ca0ad9fbadb98efc51a56ba73362ed0e0a9fa18955683e2f5cdf70a844ae"},
+      {"path": "schemas/lexical-evidence-envelope.schema.json", "bytes": 5198, "sha256": "ca0b5a5f1852fd7c6b9e0486143f19312d9bd3e8021536066139925d50ce1e45"},
+      {"path": "outputs/SSMI_LexicalEvidence_Adapter_v0_1.zip", "bytes": 34994, "sha256": "36853698cc8ee78af0002ba3fc145d1ed482c1b0aa08b8cc53292c54690fa7a9"}
+    ],
+    "recorded_tests": 19
+  },
+  "recorded_design_references": [
+    {
+      "repository": "dastardlyrat/Lexicon-Atlas",
+      "version_label": "v0.1.4",
+      "commit": "e80a47020b54c9da918a994805132ae82fbde61b",
+      "use": "source-separated catalog and collision design reference"
+    },
+    {
+      "repository": "alia-june/xOSG-prototype",
+      "commit": "fc8f693e046f8ee34b07fc89dd24c9eec82cd805",
+      "artifacts": [
+        {"name": "Lexicon Core catalog adapter", "blob": "761213e7e109264ffee7fb2898370ea43d367f43"},
+        {"name": "Lexicon Core synthesis", "blob": "bdbebeb9e1874684102b23c379f1769d5e77a500"},
+        {"name": "Lexicon Core collisions", "blob": "7572c74fffe3ec3ea743f0217d1c1723b24320a5"}
+      ]
+    }
+  ],
+  "authority_limit": "Hashes and repository locators establish recorded representation identity only; they do not prove authorship, chronology, lexical truth, adoption, authority or semantic compatibility.",
+  "runtime_network_required": false,
+  "external_corpus_included": false,
+  "real_world_perception_claimed": false
+}

@@ -1,0 +1,151 @@
+{
+  "pass": "harness_correctness",
+  "status": "PASS",
+  "working_version": "0.2.3",
+  "date": "2026-11-18",
+  "scope": {
+    "included": [
+      "candidate grading channel fidelity",
+      "flat versus structured evidence labeling",
+      "unique scoring denominators",
+      "fixture identity agreement",
+      "ambiguous input-shape rejection",
+      "structured candidate-level consistency",
+      "candidate and validation-case schema parity",
+      "regression and benchmark comparison"
+    ],
+    "excluded": [
+      "path-containment hardening",
+      "resource limits",
+      "hostile or oversized input testing",
+      "random or mutation fuzzing",
+      "bounded exhaustive state enumeration",
+      "new semantic fixtures",
+      "document ingestion",
+      "packaging",
+      "Git and publication"
+    ]
+  },
+  "benchmark_sequence": [
+    {
+      "stage": "pre-correctness harness",
+      "passed": 82,
+      "failed": 0,
+      "fixture_count": 82,
+      "pass_pct": 100.0,
+      "qualification": "Contained a channel-collapsing false pass for SYM-035."
+    },
+    {
+      "stage": "corrected harness before governed engine correction",
+      "passed": 81,
+      "failed": 1,
+      "fixture_count": 82,
+      "pass_pct": 98.8,
+      "failures": ["SYM-035"]
+    },
+    {
+      "stage": "corrected harness after governed SYM-035 correction",
+      "passed": 82,
+      "failed": 0,
+      "fixture_count": 82,
+      "pass_pct": 100.0,
+      "remaining_failures": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "HC-001",
+      "status": "CORRECTED",
+      "title": "Expected result categories were collapsed across claims and provenance",
+      "evidence": "The former grader flattened expected.* and accepted each value from claims union provenance.",
+      "correction": "Non-provenance expected values are now required from claims; expected.provenance is required from provenance. Wrong-channel values are reported as misclassified and fail grading.",
+      "regression": "tests/harness_correctness_test.py wrong-claim and wrong-provenance cases"
+    },
+    {
+      "id": "HC-002",
+      "status": "CORRECTED",
+      "title": "Flat self-declared invariants were reported like verified structured evidence",
+      "evidence": "A legacy flat CandidateResult could self-assert invariant booleans without an interpretation graph.",
+      "correction": "Flat results remain compatible but are labeled flat_self_declared; structured results are labeled structured_verified only after trace and source checks pass. Verified source and provenance scores are null for flat results while declared scores remain explicit.",
+      "regression": "tests/harness_correctness_test.py evidence-mode cases"
+    },
+    {
+      "id": "HC-003",
+      "status": "CORRECTED",
+      "title": "Score denominators did not distinguish claims, provenance and unknowns",
+      "evidence": "required_claim_recall used one flattened expected denominator that included provenance.",
+      "correction": "The report now separates required claim, required provenance and required unknown recall, uses unique values, and defines empty required categories as recall 1.0.",
+      "regression": "tests/harness_correctness_test.py score and duplicate cases"
+    },
+    {
+      "id": "HC-004",
+      "status": "CORRECTED",
+      "title": "Resolved fixture path identity was not compared with the requested fixture ID",
+      "evidence": "Case-altered fixture IDs could resolve to a file without an explicit internal identity agreement check.",
+      "correction": "The loaded fixture_id must exactly equal the candidate fixture_id or validation exits with structural error code 2.",
+      "regression": "tests/harness_correctness_test.py fixture identity case"
+    },
+    {
+      "id": "HC-005",
+      "status": "CORRECTED",
+      "title": "An object satisfying both complete input shapes was silently treated as a fixture",
+      "evidence": "Document-type detection checked the complete fixture field set before the complete candidate field set.",
+      "correction": "Inputs satisfying both complete shapes are rejected as ambiguous with structural error code 2.",
+      "regression": "tests/harness_correctness_test.py ambiguous shape case"
+    },
+    {
+      "id": "HC-006",
+      "status": "CORRECTED",
+      "title": "Published top-level schemas were less specific than executable validators",
+      "evidence": "Candidate invariant properties and validation-case bearer and expected subfields were not fully declared.",
+      "correction": "Candidate and validation-case schemas now express required invariant, bearer and expected fields and their retained primitive types. The focused test locks their required sets to executable constants.",
+      "regression": "tests/harness_correctness_test.py schema required-set cases"
+    },
+    {
+      "id": "HC-007",
+      "status": "CORRECTED",
+      "title": "Structured candidate levels were not checked against value prefixes",
+      "evidence": "A candidate node value beginning message: could be relabeled ANALYSIS without a dedicated validator error.",
+      "correction": "Structured candidate, assessment, alternative and provenance records are checked against the prototype's deterministic level mapping.",
+      "regression": "tests/harness_correctness_test.py forged level case"
+    },
+    {
+      "id": "HC-008",
+      "status": "CORRECTED_WITH_GOVERNED_ENGINE_CHANGE",
+      "title": "SYM-035 bearer-set scope was emitted in claims but required in provenance",
+      "evidence": "The corrected harness reduced the benchmark from 82/82 to 81/82 and reported scope:bearer_set as wrong-channel.",
+      "correction": "The related-bearer triangle rule now emits scope:bearer_set through provenance. The fixture was not changed. The legend and harness regressions require the provenance channel and reject the claims channel.",
+      "regression": "tests/legend_scope_test.py and tests/harness_correctness_test.py SYM-035 cases"
+    }
+  ],
+  "checks": {
+    "test_scripts": 18,
+    "test_scripts_passed": 18,
+    "benchmark_fixture_count": 82,
+    "benchmark_passed": 82,
+    "benchmark_failed": 0,
+    "previously_passing_regressions": [],
+    "corrected_harness_newly_exposed_false_passes": ["SYM-035"],
+    "post_correction_remaining_failures": []
+  },
+  "preservation": {
+    "fixtures_modified": 0,
+    "coverage_annotations_modified": 0,
+    "trace_modified": false,
+    "fixture_set_sha256": "938eb1c435b15640bd452fa4dedcde80d3a4a4bdf98832cc57aef9f8d4bb1874",
+    "trace_sha256": "7ce8fa14e74ad86362bdbd2a4cac4391a6faa96f79964747ae3db748a8e62061",
+    "fixture_coverage_sha256": "4e343db6560429d20c36f516c25264283c2659d461b664358243c229af023af3",
+    "taxonomy_sha256": "a37c2dad950c0226ef023c95882ef27a7ab78b5e1c14ea7c97fec6f5127fa7d6",
+    "symbol_families_sha256": "77a2ecdb391334d9a290ff852bd03ef206ebf55b359fbd613d047b561a21fcde"
+  },
+  "changed_component_hashes": {
+    "engine/minimal_interpreter.py": "ae3a0f18ec27b9747ebea8e023c292dedd5dd481ec1d4500c4ed1e983746873b",
+    "runner/run_validation.py": "18fe524615d5899869a2079bb3dfcf354bc682864daeb87f26ce7f972bf7d823",
+    "schemas/candidate-result.schema.json": "e0caecc670e6616380de9143a2d45fa15c8f3505e8fed64bcb8a6c0084c874f1",
+    "schemas/validation-case.schema.json": "ccf19e191ef4406f3210912dcd057d30fff6f84deaa709339dab325a2c77f097",
+    "schemas/interpretation.schema.json": "89f8872b21d91eb4befc8579cc7cc31b9a9aad5ffb0c36bd4552e93ff2db509c",
+    "tests/harness_correctness_test.py": "642233a8ed9301acb3a3ddb1e6db96314aeefa16a340ea91cdd3e3a3f1fd7d46",
+    "tests/legend_scope_test.py": "4925c82d13c9adb90ed8216825d241428189badaf4e8fbf19055482843cf2733"
+  },
+  "boundary": "PASS means the corrected harness and bounded v0.2.3 interpreter satisfy the supplied 82 synthetic fixtures under the checks listed here. This pass did not perform security hardening, fuzzing, exhaustive state enumeration, document ingestion, OCR, perception or real-world validation."
+}

@@ -1,0 +1,20 @@
+{
+  "fixture_id": "WB-038",
+  "title": "Identical surface text has distinct local roles",
+  "bearer": {
+    "kind": "static_text",
+    "source": "LEGEND\nTEMP = LABEL\nREADING\nTEMP 90",
+    "completeness": "COMPLETE"
+  },
+  "expected": {
+    "observations": ["occurrence:TEMP#legend", "occurrence:TEMP#reading"],
+    "structures": ["symbol_family:TEMP", "role:TEMP#legend=legend_term", "role:TEMP#reading=measurement_label"],
+    "symbols": [], "signs": [],
+    "messages": ["message:temperature reading is 90"],
+    "implications": [], "provenance": []
+  },
+  "forbidden_inferences": ["role:TEMP#legend=measurement_label", "occurrence_merge:TEMP#legend=TEMP#reading"],
+  "required_unknowns": [],
+  "properties": ["P-001"],
+  "notes": ["Surface equality does not establish role equality."]
+}

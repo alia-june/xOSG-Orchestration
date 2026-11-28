@@ -1,0 +1,11 @@
+{
+  "case_ceiling": 12000,
+  "discrepancies": 1,
+  "executed_cases": 10394,
+  "expected_outcomes": 10393,
+  "first_discrepancy_case_id": "EX-GRAPH-PRESENCE-interpretation-schema_version",
+  "matrix_version": "1.0",
+  "planned_cases": 10547,
+  "status": "FAIL",
+  "stopped_early": true
+}

@@ -1,0 +1,11 @@
+{
+  "case_ceiling": 12000,
+  "discrepancies": 0,
+  "executed_cases": 10547,
+  "expected_outcomes": 10547,
+  "first_discrepancy_case_id": null,
+  "matrix_version": "1.0",
+  "planned_cases": 10547,
+  "status": "PASS",
+  "stopped_early": false
+}

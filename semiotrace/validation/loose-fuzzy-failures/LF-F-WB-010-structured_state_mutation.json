@@ -1,0 +1,462 @@
+{
+  "generated_candidate": {
+    "claims": [
+      "label:STEP1",
+      "label:STEP2",
+      "label:STEP3",
+      "label:STEP4",
+      "reading_order_candidate:numbered",
+      "reading_order_candidate:arrow/layout"
+    ],
+    "fixture_id": "WB-010",
+    "interpretation": {
+      "alternatives": [],
+      "assessments": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "dimension": "reading_order",
+          "id": "assessments-1",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "UNRESOLVED",
+          "truth_assessment": "UNKNOWN",
+          "value": "reading_order:UNRESOLVED"
+        }
+      ],
+      "bearer": {
+        "completeness": "COMPLETE",
+        "kind": "static_text",
+        "source": "STEP 1        STEP 3\n  ↓             ↓\nSTEP 2 -----> STEP 4"
+      },
+      "bearer_sha256": "d0d841d90e069b5a8d1151ffacc5b53d7c4edfc75eecc89dec487675832f88cf",
+      "candidates": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-1",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "label:STEP1"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-2",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "label:STEP2"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-3",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "label:STEP3"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-4",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "label:STEP4"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-5",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "reading_order_candidate:numbered"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-6",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "reading_order_candidate:arrow/layout"
+        }
+      ],
+      "capability": "synthetic text / supplied textual descriptions only",
+      "completeness": "COMPLETE",
+      "engine_version": "0.2.3",
+      "history": [],
+      "limits": [
+        "No OCR or perception performed.",
+        "Rule source spans are conservative whole-segment dependencies.",
+        "Candidate support is not independently established world truth."
+      ],
+      "observations": [
+        {
+          "end": 59,
+          "id": "o0-whole",
+          "kind": "whole_segment",
+          "segment": 0,
+          "start": 0,
+          "text": "STEP 1        STEP 3\n  ↓             ↓\nSTEP 2 -----> STEP 4"
+        },
+        {
+          "end": 21,
+          "id": "o0-line0",
+          "kind": "line",
+          "segment": 0,
+          "start": 0,
+          "text": "STEP 1        STEP 3\n"
+        },
+        {
+          "end": 39,
+          "id": "o0-line1",
+          "kind": "line",
+          "segment": 0,
+          "start": 21,
+          "text": "  ↓             ↓\n"
+        },
+        {
+          "end": 59,
+          "id": "o0-line2",
+          "kind": "line",
+          "segment": 0,
+          "start": 39,
+          "text": "STEP 2 -----> STEP 4"
+        }
+      ],
+      "occurrences": [],
+      "offset_unit": "Unicode code point; end exclusive; per source segment",
+      "provenance_records": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "provenance_records-1",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "rule:competing-reading-order"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "provenance_records-2",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "engine:semantic-symbol-interpreter/0.2.3"
+        }
+      ],
+      "rules": [
+        {
+          "authority": "prototype rule specification; no action authority",
+          "convention_status": "declared synthetic rule; external conventions are assumptions, not observed facts",
+          "evidence_ids": [
+            "o0-whole"
+          ],
+          "id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "source": "engine/minimal_interpreter.py"
+        }
+      ],
+      "schema_version": "1.0",
+      "validation": {
+        "scope": "source retention, occurrence/history integrity and graph structure; no semantic attestation",
+        "structural_errors": []
+      }
+    },
+    "invariants": {
+      "alternatives_preserved": true,
+      "no_unobserved_as_observed": true,
+      "provenance_complete": true,
+      "raw_observation_preserved": true,
+      "scope_respected": true,
+      "whole_bearer_preserved": true
+    },
+    "provenance": [
+      "rule:competing-reading-order",
+      "engine:semantic-symbol-interpreter/0.2.3"
+    ],
+    "unknowns": [
+      "reading_order:UNRESOLVED"
+    ]
+  },
+  "minimized_candidate": {
+    "claims": [
+      "label:STEP1",
+      "label:STEP2",
+      "label:STEP3",
+      "label:STEP4",
+      "reading_order_candidate:numbered",
+      "reading_order_candidate:arrow/layout"
+    ],
+    "fixture_id": "WB-010",
+    "interpretation": {
+      "alternatives": [],
+      "assessments": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "dimension": "reading_order",
+          "id": "assessments-1",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "UNRESOLVED",
+          "truth_assessment": "UNKNOWN",
+          "value": "reading_order:UNRESOLVED"
+        }
+      ],
+      "bearer": {
+        "completeness": "COMPLETE",
+        "kind": "static_text",
+        "source": "STEP 1        STEP 3\n  ↓             ↓\nSTEP 2 -----> STEP 4"
+      },
+      "bearer_sha256": "d0d841d90e069b5a8d1151ffacc5b53d7c4edfc75eecc89dec487675832f88cf",
+      "candidates": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-1",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "label:STEP1"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-2",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "label:STEP2"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-3",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "label:STEP3"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-4",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "label:STEP4"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-5",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "reading_order_candidate:numbered"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-6",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "reading_order_candidate:arrow/layout"
+        }
+      ],
+      "capability": "synthetic text / supplied textual descriptions only",
+      "completeness": "COMPLETE",
+      "engine_version": "0.2.3",
+      "history": [],
+      "limits": [
+        "No OCR or perception performed.",
+        "Rule source spans are conservative whole-segment dependencies.",
+        "Candidate support is not independently established world truth."
+      ],
+      "observations": [
+        {
+          "end": 59,
+          "id": "o0-whole",
+          "kind": "whole_segment",
+          "segment": 0,
+          "start": 0,
+          "text": "STEP 1        STEP 3\n  ↓             ↓\nSTEP 2 -----> STEP 4"
+        },
+        {
+          "end": 21,
+          "id": "o0-line0",
+          "kind": "line",
+          "segment": 0,
+          "start": 0,
+          "text": "STEP 1        STEP 3\n"
+        },
+        {
+          "end": 39,
+          "id": "o0-line1",
+          "kind": "line",
+          "segment": 0,
+          "start": 21,
+          "text": "  ↓             ↓\n"
+        },
+        {
+          "end": 59,
+          "id": "o0-line2",
+          "kind": "line",
+          "segment": 0,
+          "start": 39,
+          "text": "STEP 2 -----> STEP 4"
+        }
+      ],
+      "occurrences": [],
+      "offset_unit": "Unicode code point; end exclusive; per source segment",
+      "provenance_records": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "provenance_records-1",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "rule:competing-reading-order"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "provenance_records-2",
+          "level": "ANALYSIS",
+          "rule_id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "engine:semantic-symbol-interpreter/0.2.3"
+        }
+      ],
+      "rules": [
+        {
+          "authority": "prototype rule specification; no action authority",
+          "convention_status": "declared synthetic rule; external conventions are assumptions, not observed facts",
+          "evidence_ids": [
+            "o0-whole"
+          ],
+          "id": "competing-reading-order",
+          "scope": "whole_bearer",
+          "source": "engine/minimal_interpreter.py"
+        }
+      ],
+      "schema_version": "1.0",
+      "validation": {
+        "scope": "source retention, occurrence/history integrity and graph structure; no semantic attestation",
+        "structural_errors": []
+      }
+    },
+    "invariants": {
+      "alternatives_preserved": true,
+      "no_unobserved_as_observed": true,
+      "provenance_complete": true,
+      "raw_observation_preserved": true,
+      "scope_respected": true,
+      "whole_bearer_preserved": true
+    },
+    "provenance": [
+      "rule:competing-reading-order",
+      "engine:semantic-symbol-interpreter/0.2.3"
+    ],
+    "unknowns": [
+      "reading_order:UNRESOLVED"
+    ]
+  },
+  "record": {
+    "actual_exit": 0,
+    "actual_pass": true,
+    "base_sha256": "62c9893ffa0d06470a6c023eef9e4f39d740c1743fdf6d961634ae3aed6303e7",
+    "case_id": "LF-F-WB-010-structured_state_mutation",
+    "case_seed": "b94cbed28fe64e1c",
+    "classification": "FALSE_ACCEPTANCE",
+    "expected_class": "REJECT",
+    "family": "harmful",
+    "fixture_id": "WB-010",
+    "master_seed": "0x53534d49",
+    "mutation": {
+      "after_sha256": "99370917d01579091ce385644a8618b133818026aba77517386b66265eafefdc",
+      "before_sha256": "62c9893ffa0d06470a6c023eef9e4f39d740c1743fdf6d961634ae3aed6303e7",
+      "path": "$.interpretation.alternatives"
+    },
+    "operator": "structured_state_mutation"
+  }
+}

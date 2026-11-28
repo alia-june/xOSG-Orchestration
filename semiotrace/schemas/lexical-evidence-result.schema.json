@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/semiotrace/lexical-evidence-result/0.1",
+  "title": "SemioTrace lexical-evidence result 0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "contract_id",
+    "envelope_sha256",
+    "target_observation_id",
+    "segment",
+    "start",
+    "end",
+    "observed_text",
+    "target_kind",
+    "status",
+    "provider",
+    "records",
+    "ranking",
+    "unresolved",
+    "authority",
+    "authority_effect",
+    "meaning_selected",
+    "execution_allowed"
+  ],
+  "properties": {
+    "id": {"type": "string", "pattern": "^lex-evidence-"},
+    "contract_id": {"const": "ssmi.lexical-evidence/0.1"},
+    "envelope_sha256": {"$ref": "#/$defs/digest"},
+    "target_observation_id": {"type": "string", "minLength": 1},
+    "segment": {"type": "integer", "minimum": 0},
+    "start": {"type": "integer", "minimum": 0},
+    "end": {"type": "integer", "minimum": 0},
+    "observed_text": {"type": "string"},
+    "target_kind": {"enum": ["word", "non_lexical_symbol"]},
+    "status": {
+      "enum": ["AVAILABLE", "COLLISION", "CONFLICTED", "NOT_APPLICABLE", "UNRESOLVED"]
+    },
+    "provider": {"type": "object"},
+    "records": {"type": "array"},
+    "ranking": {"type": "object"},
+    "unresolved": {"type": "array"},
+    "authority": {"type": "object"},
+    "authority_effect": {"const": "NONE"},
+    "meaning_selected": {"const": false},
+    "execution_allowed": {"const": false}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  }
+}

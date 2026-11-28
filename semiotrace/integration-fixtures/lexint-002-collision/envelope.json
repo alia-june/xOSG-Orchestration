@@ -1,0 +1,14 @@
+{
+  "contract_id": "ssmi.lexical-evidence/0.1",
+  "request": {"fixture_id": "LEXINT-002", "bearer_sha256": "a745cc6820049cced65d230d02f111663e3fd8ce9a9c21343f209114949e2417", "target": {"observation_id": "o0-line1", "segment": 0, "start": 7, "end": 11, "text": "bank", "target_kind": "word"}, "context": {"scope": "whole_bearer", "source_ids": ["o0-whole", "o0-line1"]}},
+  "provider": {"module_id": "lexicon-core", "module_version": "0.1", "ruleset_digest": "1111111111111111111111111111111111111111111111111111111111111111", "configuration_digest": "2222222222222222222222222222222222222222222222222222222222222222", "artifact_digest": "3333333333333333333333333333333333333333333333333333333333333333"},
+  "status": "collision",
+  "records": [
+    {"id": "record-bank-finance", "provider": "Open English WordNet", "provider_reference": "oewn-bank-n-1", "reference_kind": "source_native", "origin_class": "EXTERNAL_LOOKUP", "display_spelling": "bank", "normalized_spelling": "bank", "part_of_speech": "noun", "definition": "an invented financial repository used only by this synthetic fixture", "source_digest": "4444444444444444444444444444444444444444444444444444444444444444", "score": 57, "score_semantics": "ordering_only_not_probability"},
+    {"id": "record-bank-river", "provider": "Synthetic Archive", "provider_reference": "local-bank-2", "reference_kind": "generated_local_locator", "origin_class": "EXTERNAL_LOOKUP", "display_spelling": "bank", "normalized_spelling": "bank", "part_of_speech": "noun", "definition": "an invented raised edge beside a synthetic river", "source_digest": null, "score": 31, "score_semantics": "ordering_only_not_probability"}
+  ],
+  "ranking": {"method_id": "lexicon-core.synthesis/0.1", "ranked_record_ids": ["record-bank-finance", "record-bank-river"], "leading_record_id": "record-bank-finance", "score_semantics": "ordering_only_not_probability", "meaning_selected": false},
+  "unresolved": [],
+  "authority": {"authority_effect": "NONE", "meaning_selected": false, "execution_allowed": false}
+}
+

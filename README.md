@@ -17,4 +17,17 @@ supports.
 
 ## Components
 
-No component has been admitted to `main` yet.
+### [SemioTrace](semiotrace/)
+
+SemioTrace v0.2.4 is an implementation-neutral research prototype for
+constructing provenance-bearing candidate interpretations from synthetic text
+bearers. It preserves whole-bearer context, alternatives, uncertainty, and
+evidence dependencies across candidate symbols, signs, messages, and
+implications. An optional lexical-evidence stage is kept separate from the base
+interpretation result.
+
+Its included harness exercises a synthetic fixture corpus, adversarial
+uncertainty states, loose/fuzzy mutations, and bounded exhaustion cases. Those
+tests establish behavior only within their declared fixtures and invariants;
+they do not establish OCR, visual perception, general document understanding,
+or real-world semantic correctness.

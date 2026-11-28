@@ -1,0 +1,655 @@
+{
+  "schema_version": "1.0",
+  "expectations_locked_before_run": true,
+  "original_corpus": {
+    "engine": "semantic-symbol-interpreter/0.2.3",
+    "fixture_count": 82,
+    "passed": 82,
+    "failed": 0,
+    "pass_pct": 100.0
+  },
+  "new_fixture_baseline": {
+    "engine": "semantic-symbol-interpreter/0.2.3",
+    "fixture_count": 12,
+    "passed": 0,
+    "failed": 12,
+    "pass_pct": 0.0,
+    "results": [
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-001",
+        "pass": false,
+        "missing_required": [
+          "historical:OPEN",
+          "current_text:CLOSED",
+          "supersession:T1->T0",
+          "message_effective:CLOSED",
+          "temporal_frame:T0",
+          "temporal_frame:T1",
+          "history:OPEN retained"
+        ],
+        "missing_required_claims": [
+          "historical:OPEN",
+          "current_text:CLOSED",
+          "supersession:T1->T0",
+          "message_effective:CLOSED"
+        ],
+        "missing_required_provenance": [
+          "temporal_frame:T0",
+          "temporal_frame:T1",
+          "history:OPEN retained"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.0,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 1.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 1.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-001.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-002",
+        "pass": false,
+        "missing_required": [
+          "historical:OPEN",
+          "observed:CLOSED",
+          "temporal_frame:T0",
+          "temporal_frame:T1"
+        ],
+        "missing_required_claims": [
+          "historical:OPEN",
+          "observed:CLOSED"
+        ],
+        "missing_required_provenance": [
+          "temporal_frame:T0",
+          "temporal_frame:T1"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [
+          "effective_state:UNRESOLVED"
+        ],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.0,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 0.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 0.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-002.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-003",
+        "pass": false,
+        "missing_required": [
+          "frame:NORTH",
+          "frame:PLATFORM",
+          "frame:CLOSED",
+          "sequence:1->2->3",
+          "message:NORTH PLATFORM CLOSED",
+          "temporal_frame:1",
+          "temporal_frame:2",
+          "temporal_frame:3"
+        ],
+        "missing_required_claims": [
+          "frame:NORTH",
+          "frame:PLATFORM",
+          "frame:CLOSED",
+          "sequence:1->2->3",
+          "message:NORTH PLATFORM CLOSED"
+        ],
+        "missing_required_provenance": [
+          "temporal_frame:1",
+          "temporal_frame:2",
+          "temporal_frame:3"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.0,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 1.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 1.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-003.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-004",
+        "pass": false,
+        "missing_required": [
+          "frame_fragment:PLATFORM",
+          "temporal_frame:observed fragment"
+        ],
+        "missing_required_claims": [
+          "frame_fragment:PLATFORM"
+        ],
+        "missing_required_provenance": [
+          "temporal_frame:observed fragment"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [
+          "preceding_frames:UNKNOWN",
+          "following_frames:UNKNOWN"
+        ],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.0,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 0.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 0.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-004.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-005",
+        "pass": false,
+        "missing_required": [
+          "node:1 MIX",
+          "node:2 HEAT",
+          "node:3 SERVE",
+          "reading_order:1->2->3",
+          "message:MIX then HEAT then SERVE",
+          "reading_order_dependency:explicit ORDER line"
+        ],
+        "missing_required_claims": [
+          "node:1 MIX",
+          "node:2 HEAT",
+          "node:3 SERVE",
+          "reading_order:1->2->3",
+          "message:MIX then HEAT then SERVE"
+        ],
+        "missing_required_provenance": [
+          "reading_order_dependency:explicit ORDER line"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.0,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 1.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 1.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-005.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-006",
+        "pass": false,
+        "missing_required": [
+          "node:1 MIX",
+          "node:2 HEAT",
+          "node:3 SERVE",
+          "reading_order_candidate:1->2->3",
+          "reading_order_candidate:3->2->1",
+          "reading_order_dependency:numbering",
+          "reading_order_dependency:arrows"
+        ],
+        "missing_required_claims": [
+          "node:1 MIX",
+          "node:2 HEAT",
+          "node:3 SERVE",
+          "reading_order_candidate:1->2->3",
+          "reading_order_candidate:3->2->1"
+        ],
+        "missing_required_provenance": [
+          "reading_order_dependency:numbering",
+          "reading_order_dependency:arrows"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [
+          "reading_order:CONFLICTED"
+        ],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.0,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 0.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 0.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-006.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-007",
+        "pass": false,
+        "missing_required": [
+          "observed:CODE A?7",
+          "reconstruction:CODE AB7",
+          "reconstruction_marked_generated:CODE AB7"
+        ],
+        "missing_required_claims": [
+          "observed:CODE A?7",
+          "reconstruction:CODE AB7"
+        ],
+        "missing_required_provenance": [
+          "reconstruction_marked_generated:CODE AB7"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [
+          "missing_character:UNKNOWN"
+        ],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.0,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 0.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 0.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-007.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-008",
+        "pass": false,
+        "missing_required": [
+          "observed:CODE AB7",
+          "message:code is AB7",
+          "source_span:CODE AB7"
+        ],
+        "missing_required_claims": [
+          "observed:CODE AB7",
+          "message:code is AB7"
+        ],
+        "missing_required_provenance": [
+          "source_span:CODE AB7"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.0,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 1.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 1.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-008.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-009",
+        "pass": false,
+        "missing_required": [
+          "condition:ALARM ACTIVE",
+          "source_span:conditional rule"
+        ],
+        "missing_required_claims": [
+          "condition:ALARM ACTIVE"
+        ],
+        "missing_required_provenance": [
+          "source_span:conditional rule"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.5,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 1.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 1.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-009.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-010",
+        "pass": false,
+        "missing_required": [
+          "condition:ALARM ACTIVE",
+          "source_span:conditional rule"
+        ],
+        "missing_required_claims": [
+          "condition:ALARM ACTIVE"
+        ],
+        "missing_required_provenance": [
+          "source_span:conditional rule"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.75,
+          "required_provenance_recall": 0.5,
+          "required_unknown_recall": 1.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 1.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-010.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-011",
+        "pass": false,
+        "missing_required": [
+          "bearer:A",
+          "instruction:USE ROUTE BLUE",
+          "message_effective:USE ROUTE BLUE",
+          "bearer:A supplies instruction"
+        ],
+        "missing_required_claims": [
+          "bearer:A",
+          "instruction:USE ROUTE BLUE",
+          "message_effective:USE ROUTE BLUE"
+        ],
+        "missing_required_provenance": [
+          "bearer:A supplies instruction"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.0,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 1.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 1.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-011.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      },
+      {
+        "document_type": "candidate_result",
+        "source": "candidate.json",
+        "fixture_id": "NFX-012",
+        "pass": false,
+        "missing_required": [
+          "bearer:A",
+          "bearer:B",
+          "instruction:USE ROUTE BLUE",
+          "revocation:DO NOT USE ROUTE BLUE",
+          "relation:B->A",
+          "message_effective:DO NOT USE ROUTE BLUE",
+          "bearer:A supplies instruction",
+          "bearer:B supplies revocation",
+          "bearer_set_dependency:B->A",
+          "history:USE ROUTE BLUE retained"
+        ],
+        "missing_required_claims": [
+          "bearer:A",
+          "bearer:B",
+          "instruction:USE ROUTE BLUE",
+          "revocation:DO NOT USE ROUTE BLUE",
+          "relation:B->A",
+          "message_effective:DO NOT USE ROUTE BLUE"
+        ],
+        "missing_required_provenance": [
+          "bearer:A supplies instruction",
+          "bearer:B supplies revocation",
+          "bearer_set_dependency:B->A",
+          "history:USE ROUTE BLUE retained"
+        ],
+        "misclassified_required": [],
+        "forbidden_present": [],
+        "missing_required_unknowns": [],
+        "invariant_failures": [],
+        "duplicate_input_values": {
+          "claims": [],
+          "unknowns": [],
+          "provenance": []
+        },
+        "verification": {
+          "evidence_mode": "structured_verified",
+          "structured_trace_present": true,
+          "structural_verification": "PASS",
+          "invariants": "STRUCTURALLY_VERIFIED"
+        },
+        "scores": {
+          "required_claim_recall": 0.0,
+          "required_provenance_recall": 0.0,
+          "required_unknown_recall": 1.0,
+          "overreach_count": 0,
+          "ambiguity_retention": 1.0,
+          "provenance_completeness": 1.0,
+          "source_preservation": 1.0,
+          "declared_provenance_completeness": 1.0,
+          "declared_source_preservation": 1.0
+        },
+        "fixture_file": "nfx-012.json",
+        "validator_exit_code": 1,
+        "failure_stage": "grading",
+        "failure_kind": "semantic_failure"
+      }
+    ]
+  },
+  "acceptance_thresholds": {
+    "original_required": "82/82",
+    "new_final_required": "12/12",
+    "combined_final_required": "94/94"
+  },
+  "note": "New failures are preserved diagnostic evidence; expectations were not rewritten."
+}

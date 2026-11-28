@@ -1,0 +1,52 @@
+{
+  "batch": "related_and_whole_bearer_legend_scope",
+  "status": "PASS",
+  "baseline": {
+    "working_version": "0.2.3",
+    "stage": "after declared convention",
+    "passed": 73,
+    "failed": 9,
+    "fixture_count": 82,
+    "pass_pct": 89.0
+  },
+  "successor": {
+    "working_version": "0.2.3",
+    "stage": "after legend scope",
+    "passed": 75,
+    "failed": 7,
+    "fixture_count": 82,
+    "pass_pct": 91.5
+  },
+  "newly_passing": ["SYM-035", "SYM-038"],
+  "previously_passing_regressions": [],
+  "fixtures_added": 0,
+  "fixtures_modified": 0,
+  "governing_rule": "A legend governs only the exact supplied related-bearer or whole-bearer arrangement; legend keys and resolved occurrences retain separate identities, and no universal symbol meaning is inferred.",
+  "occurrence_result": {
+    "SYM-035": "two exact-span triangle occurrences with status and related-bearer legend-key roles",
+    "SYM-038": "two exact-span star occurrences with whole-bearer legend-key and distant-task roles"
+  },
+  "checks": [
+    {"name": "tests/self_test.py", "exit_code": 0},
+    {"name": "tests/coverage_test.py", "exit_code": 0},
+    {"name": "tests/symbol_depth_test.py", "exit_code": 0},
+    {"name": "tests/minimal_engine_test.py", "exit_code": 0},
+    {"name": "tests/prototype_contract_test.py", "exit_code": 0},
+    {"name": "tests/occurrence_history_test.py", "exit_code": 0},
+    {"name": "tests/equality_family_test.py", "exit_code": 0},
+    {"name": "tests/tilde_family_test.py", "exit_code": 0},
+    {"name": "tests/circle_family_test.py", "exit_code": 0},
+    {"name": "tests/attachment_family_test.py", "exit_code": 0},
+    {"name": "tests/fence_family_test.py", "exit_code": 0},
+    {"name": "tests/backreference_family_test.py", "exit_code": 0},
+    {"name": "tests/mode_indicator_test.py", "exit_code": 0},
+    {"name": "tests/external_convention_test.py", "exit_code": 0},
+    {"name": "tests/legend_scope_test.py", "exit_code": 0},
+    {"name": "runner/analyze_coverage.py --check --require-targets", "exit_code": 0},
+    {"name": "engine/benchmark.py", "exit_code": 0}
+  ],
+  "remaining_failures": [
+    "SYM-009", "SYM-034", "WB-003", "WB-012", "WB-013", "WB-014", "WB-019"
+  ],
+  "boundary": "This is a bounded synthetic legend-resolution result, not physical bearer discovery, OCR, visual perception, universal symbol semantics, or general regional-scope computation."
+}

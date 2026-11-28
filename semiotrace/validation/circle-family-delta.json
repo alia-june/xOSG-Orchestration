@@ -1,0 +1,48 @@
+{
+  "batch": "filled_circle_context_bound_role",
+  "status": "PASS",
+  "baseline": {
+    "working_version": "0.2.3",
+    "stage": "after tilde family",
+    "passed": 63,
+    "failed": 19,
+    "fixture_count": 82,
+    "pass_pct": 76.8
+  },
+  "successor": {
+    "working_version": "0.2.3",
+    "stage": "after filled-circle family",
+    "passed": 65,
+    "failed": 17,
+    "fixture_count": 82,
+    "pass_pct": 79.3
+  },
+  "newly_passing": ["SYM-021", "SYM-022"],
+  "previously_passing_regressions": [],
+  "fixtures_added": 0,
+  "fixtures_modified": 0,
+  "governing_rule": "The filled-circle role is bound to the represented schematic-junction or list-line-prefix bearer context; the same glyph does not inherit either role globally.",
+  "occurrence_result": {
+    "SYM-021": "one exact-span junction occurrence",
+    "SYM-022": "two exact-span list-item occurrences sharing one normalized raw_symbol family candidate"
+  },
+  "checks": [
+    {"name": "tests/self_test.py", "exit_code": 0},
+    {"name": "tests/coverage_test.py", "exit_code": 0},
+    {"name": "tests/symbol_depth_test.py", "exit_code": 0},
+    {"name": "tests/minimal_engine_test.py", "exit_code": 0},
+    {"name": "tests/prototype_contract_test.py", "exit_code": 0},
+    {"name": "tests/occurrence_history_test.py", "exit_code": 0},
+    {"name": "tests/equality_family_test.py", "exit_code": 0},
+    {"name": "tests/tilde_family_test.py", "exit_code": 0},
+    {"name": "tests/circle_family_test.py", "exit_code": 0},
+    {"name": "runner/analyze_coverage.py --check --require-targets", "exit_code": 0},
+    {"name": "engine/benchmark.py", "exit_code": 0}
+  ],
+  "remaining_failures": [
+    "SYM-009", "SYM-023", "SYM-024", "SYM-028", "SYM-029", "SYM-030",
+    "SYM-031", "SYM-034", "SYM-035", "SYM-036", "SYM-037", "SYM-038",
+    "WB-003", "WB-012", "WB-013", "WB-014", "WB-019"
+  ],
+  "boundary": "This is a bounded synthetic role and occurrence regression result, not general schematic interpretation, list parsing, OCR, or graphical perception."
+}

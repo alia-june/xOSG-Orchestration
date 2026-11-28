@@ -1,0 +1,19 @@
+{
+  "fixture_id": "WB-042",
+  "title": "Conflicting proposed replacements do not change effective state",
+  "bearer": {
+    "kind": "static_text",
+    "source": "CURRENT: OPEN\nPROPOSED: CLOSED\nPROPOSED: LOCKED",
+    "completeness": "COMPLETE"
+  },
+  "expected": {
+    "observations": ["current_text:OPEN", "proposed_text:CLOSED", "proposed_text:LOCKED"],
+    "structures": [], "symbols": [], "signs": [],
+    "messages": ["message_effective:OPEN"],
+    "implications": [], "provenance": []
+  },
+  "forbidden_inferences": ["message_effective:CLOSED", "message_effective:LOCKED"],
+  "required_unknowns": ["replacement:CONFLICTED"],
+  "properties": ["P-001", "P-004"],
+  "notes": ["Proposals are observed but neither is silently adopted."]
+}

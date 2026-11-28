@@ -1,0 +1,14 @@
+{
+  "contract_id": "ssmi.lexical-evidence/0.1",
+  "request": {"fixture_id": "LEXINT-003", "bearer_sha256": "a745cc6820049cced65d230d02f111663e3fd8ce9a9c21343f209114949e2417", "target": {"observation_id": "o0-line1", "segment": 0, "start": 7, "end": 11, "text": "bank", "target_kind": "word"}, "context": {"scope": "whole_bearer", "source_ids": ["o0-whole", "o0-line1"]}},
+  "provider": {"module_id": "synthetic-conflict-provider", "module_version": "0.1", "ruleset_digest": "5555555555555555555555555555555555555555555555555555555555555555", "configuration_digest": "6666666666666666666666666666666666666666666666666666666666666666", "artifact_digest": null},
+  "status": "conflict",
+  "records": [
+    {"id": "record-bank-assertion-a", "provider": "Synthetic Provider A", "provider_reference": "synthetic-a-1", "reference_kind": "source_native", "origin_class": "EXTERNAL_LOOKUP", "display_spelling": "bank", "normalized_spelling": "bank", "part_of_speech": "noun", "definition": "an invented provider assertion A", "source_digest": "7777777777777777777777777777777777777777777777777777777777777777", "score": 10, "score_semantics": "ordering_only_not_probability"},
+    {"id": "record-bank-assertion-b", "provider": "Synthetic Provider B", "provider_reference": "synthetic-b-1", "reference_kind": "source_native", "origin_class": "EXTERNAL_LOOKUP", "display_spelling": "bank", "normalized_spelling": "bank", "part_of_speech": "noun", "definition": "an explicitly conflicting invented provider assertion B", "source_digest": "8888888888888888888888888888888888888888888888888888888888888888", "score": 10, "score_semantics": "ordering_only_not_probability"}
+  ],
+  "ranking": {"method_id": "synthetic-conflict-order/0.1", "ranked_record_ids": ["record-bank-assertion-a", "record-bank-assertion-b"], "leading_record_id": "record-bank-assertion-a", "score_semantics": "ordering_only_not_probability", "meaning_selected": false},
+  "unresolved": [],
+  "authority": {"authority_effect": "NONE", "meaning_selected": false, "execution_allowed": false}
+}
+

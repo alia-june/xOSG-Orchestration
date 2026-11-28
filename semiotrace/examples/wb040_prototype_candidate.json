@@ -1,0 +1,251 @@
+{
+  "fixture_id": "WB-040",
+  "claims": [
+    "symbol_family:TEMP",
+    "occurrence:TEMP#panel-a",
+    "occurrence:TEMP#panel-b",
+    "ground:TEMP#panel-a->PANEL A",
+    "ground:TEMP#panel-b->PANEL B",
+    "message:PANEL A TEMP=90",
+    "message:PANEL B TEMP=94"
+  ],
+  "unknowns": [],
+  "provenance": [
+    "rule:shared-family-distinct-occurrences",
+    "engine:semantic-symbol-interpreter/0.2.2"
+  ],
+  "invariants": {
+    "raw_observation_preserved": true,
+    "whole_bearer_preserved": true,
+    "alternatives_preserved": true,
+    "no_unobserved_as_observed": true,
+    "scope_respected": true,
+    "provenance_complete": true
+  },
+  "interpretation": {
+    "schema_version": "1.0",
+    "engine_version": "0.2.2",
+    "bearer": {
+      "kind": "static_text",
+      "source": "PANEL A: TEMP 90\nPANEL B: TEMP 94",
+      "completeness": "COMPLETE"
+    },
+    "bearer_sha256": "84ae51f930169d0415f3a69e607b133d4d7cfbccbb02debf99360b34bd0025de",
+    "offset_unit": "Unicode code point; end exclusive; per source segment",
+    "observations": [
+      {
+        "id": "o0-whole",
+        "segment": 0,
+        "start": 0,
+        "end": 33,
+        "text": "PANEL A: TEMP 90\nPANEL B: TEMP 94",
+        "kind": "whole_segment"
+      },
+      {
+        "id": "o0-line0",
+        "segment": 0,
+        "start": 0,
+        "end": 17,
+        "text": "PANEL A: TEMP 90\n",
+        "kind": "line"
+      },
+      {
+        "id": "o0-line1",
+        "segment": 0,
+        "start": 17,
+        "end": 33,
+        "text": "PANEL B: TEMP 94",
+        "kind": "line"
+      }
+    ],
+    "rules": [
+      {
+        "id": "shared-family-distinct-occurrences",
+        "source": "engine/minimal_interpreter.py",
+        "scope": "whole_bearer",
+        "evidence_ids": [
+          "o0-whole"
+        ],
+        "authority": "prototype rule specification; no action authority",
+        "convention_status": "declared synthetic rule; external conventions are assumptions, not observed facts"
+      }
+    ],
+    "occurrences": [
+      {
+        "id": "occ-0-9-13-2ab939b88ab2",
+        "segment": 0,
+        "start": 9,
+        "end": 13,
+        "text": "TEMP",
+        "role": "panel_a_measurement",
+        "family_id": "candidates-1",
+        "family_value": "symbol_family:TEMP",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole",
+          "o0-line0",
+          "candidates-1"
+        ],
+        "completeness": "COMPLETE",
+        "status": "OBSERVED"
+      },
+      {
+        "id": "occ-0-26-30-ee3f89acf15d",
+        "segment": 0,
+        "start": 26,
+        "end": 30,
+        "text": "TEMP",
+        "role": "panel_b_measurement",
+        "family_id": "candidates-1",
+        "family_value": "symbol_family:TEMP",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole",
+          "o0-line1",
+          "candidates-1"
+        ],
+        "completeness": "COMPLETE",
+        "status": "OBSERVED"
+      }
+    ],
+    "history": [],
+    "candidates": [
+      {
+        "id": "candidates-1",
+        "value": "symbol_family:TEMP",
+        "level": "SYMBOL",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-2",
+        "value": "occurrence:TEMP#panel-a",
+        "level": "ANALYSIS",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-3",
+        "value": "occurrence:TEMP#panel-b",
+        "level": "ANALYSIS",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-4",
+        "value": "ground:TEMP#panel-a->PANEL A",
+        "level": "ANALYSIS",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-5",
+        "value": "ground:TEMP#panel-b->PANEL B",
+        "level": "ANALYSIS",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-6",
+        "value": "message:PANEL A TEMP=90",
+        "level": "MESSAGE",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole",
+          "candidates-1"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-7",
+        "value": "message:PANEL B TEMP=94",
+        "level": "MESSAGE",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole",
+          "candidates-1"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      }
+    ],
+    "assessments": [],
+    "alternatives": [],
+    "provenance_records": [
+      {
+        "id": "provenance_records-1",
+        "value": "rule:shared-family-distinct-occurrences",
+        "level": "ANALYSIS",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "provenance_records-2",
+        "value": "engine:semantic-symbol-interpreter/0.2.2",
+        "level": "ANALYSIS",
+        "rule_id": "shared-family-distinct-occurrences",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      }
+    ],
+    "capability": "synthetic text / supplied textual descriptions only",
+    "completeness": "COMPLETE",
+    "limits": [
+      "No OCR or perception performed.",
+      "Rule source spans are conservative whole-segment dependencies.",
+      "Candidate support is not independently established world truth."
+    ],
+    "validation": {
+      "structural_errors": [],
+      "scope": "source retention, occurrence/history integrity and graph structure; no semantic attestation"
+    }
+  }
+}

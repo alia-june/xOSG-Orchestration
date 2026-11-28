@@ -1,0 +1,20 @@
+{
+  "fixture_id": "WB-040",
+  "title": "Shared family does not collapse panel occurrences",
+  "bearer": {
+    "kind": "static_text",
+    "source": "PANEL A: TEMP 90\nPANEL B: TEMP 94",
+    "completeness": "COMPLETE"
+  },
+  "expected": {
+    "observations": ["occurrence:TEMP#panel-a", "occurrence:TEMP#panel-b"],
+    "structures": ["symbol_family:TEMP", "ground:TEMP#panel-a->PANEL A", "ground:TEMP#panel-b->PANEL B"],
+    "symbols": [], "signs": [],
+    "messages": ["message:PANEL A TEMP=90", "message:PANEL B TEMP=94"],
+    "implications": [], "provenance": []
+  },
+  "forbidden_inferences": ["occurrence_merge:TEMP#panel-a=TEMP#panel-b"],
+  "required_unknowns": [],
+  "properties": ["P-001"],
+  "notes": ["Both occurrences intentionally reference one normalized family record."]
+}

@@ -1,0 +1,11 @@
+{
+  "case_ceiling": 12000,
+  "discrepancies": 1,
+  "executed_cases": 46,
+  "expected_outcomes": 45,
+  "first_discrepancy_case_id": "EX-CAND-TYPE-invariants-null",
+  "matrix_version": "1.0",
+  "planned_cases": 10547,
+  "status": "FAIL",
+  "stopped_early": true
+}

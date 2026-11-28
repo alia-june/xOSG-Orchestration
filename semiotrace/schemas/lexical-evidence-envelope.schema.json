@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ssmi/lexical-evidence-envelope/0.1",
+  "title": "SSMI LexicalEvidence envelope 0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract_id", "request", "provider", "status", "records", "ranking", "unresolved", "authority"],
+  "properties": {
+    "contract_id": {"const": "ssmi.lexical-evidence/0.1"},
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fixture_id", "bearer_sha256", "target", "context"],
+      "properties": {
+        "fixture_id": {"type": "string", "minLength": 1, "maxLength": 128},
+        "bearer_sha256": {"$ref": "#/$defs/digest"},
+        "target": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["observation_id", "segment", "start", "end", "text", "target_kind"],
+          "properties": {
+            "observation_id": {"type": "string", "minLength": 1},
+            "segment": {"type": "integer", "minimum": 0},
+            "start": {"type": "integer", "minimum": 0},
+            "end": {"type": "integer", "minimum": 0},
+            "text": {"type": "string"},
+            "target_kind": {"enum": ["word", "non_lexical_symbol"]}
+          }
+        },
+        "context": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["scope", "source_ids"],
+          "properties": {
+            "scope": {"const": "whole_bearer"},
+            "source_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+          }
+        }
+      }
+    },
+    "provider": {"$ref": "#/$defs/provider"},
+    "status": {"enum": ["records_available", "collision", "conflict", "not_applicable", "unresolved"]},
+    "records": {"type": "array", "items": {"$ref": "#/$defs/record"}},
+    "ranking": {"$ref": "#/$defs/ranking"},
+    "unresolved": {"type": "array", "items": {"$ref": "#/$defs/unresolved"}},
+    "authority": {"$ref": "#/$defs/authority"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "provider": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["module_id", "module_version", "ruleset_digest", "configuration_digest", "artifact_digest"],
+      "properties": {
+        "module_id": {"type": "string", "minLength": 1},
+        "module_version": {"type": "string", "minLength": 1},
+        "ruleset_digest": {"$ref": "#/$defs/digest"},
+        "configuration_digest": {"$ref": "#/$defs/digest"},
+        "artifact_digest": {"oneOf": [{"$ref": "#/$defs/digest"}, {"type": "null"}]}
+      }
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "provider", "provider_reference", "reference_kind", "origin_class", "display_spelling", "normalized_spelling", "part_of_speech", "definition", "source_digest", "score", "score_semantics"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "provider": {"type": "string", "minLength": 1},
+        "provider_reference": {"type": "string", "minLength": 1},
+        "reference_kind": {"enum": ["source_native", "generated_local_locator"]},
+        "origin_class": {"enum": ["DETERMINISTIC_RULE", "STATISTICAL_MODEL", "LLM_INFERENCE", "EXTERNAL_LOOKUP", "ADAPTER_NORMALIZATION"]},
+        "display_spelling": {"type": "string", "minLength": 1},
+        "normalized_spelling": {"type": "string", "minLength": 1},
+        "part_of_speech": {"type": "string", "minLength": 1},
+        "definition": {"type": "string", "minLength": 1},
+        "source_digest": {"oneOf": [{"$ref": "#/$defs/digest"}, {"type": "null"}]},
+        "score": {"type": "number"},
+        "score_semantics": {"const": "ordering_only_not_probability"}
+      }
+    },
+    "ranking": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method_id", "ranked_record_ids", "leading_record_id", "score_semantics", "meaning_selected"],
+      "properties": {
+        "method_id": {"type": "string", "minLength": 1},
+        "ranked_record_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "leading_record_id": {"type": ["string", "null"]},
+        "score_semantics": {"const": "ordering_only_not_probability"},
+        "meaning_selected": {"const": false}
+      }
+    },
+    "unresolved": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["segment", "start", "end", "text", "reason"],
+      "properties": {
+        "segment": {"type": "integer", "minimum": 0},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 0},
+        "text": {"type": "string"},
+        "reason": {"type": "string", "minLength": 1}
+      }
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["authority_effect", "meaning_selected", "execution_allowed"],
+      "properties": {
+        "authority_effect": {"const": "NONE"},
+        "meaning_selected": {"const": false},
+        "execution_allowed": {"const": false}
+      }
+    }
+  }
+}
+

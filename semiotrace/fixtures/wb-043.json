@@ -1,0 +1,20 @@
+{
+  "fixture_id": "WB-043",
+  "title": "Descriptive correction mention does not mutate history",
+  "bearer": {
+    "kind": "static_text",
+    "source": "EXAMPLE ONLY\nQUOTE: \"OPEN [struck] CLOSED\"",
+    "completeness": "COMPLETE"
+  },
+  "expected": {
+    "observations": ["quoted_text:OPEN [struck] CLOSED"],
+    "structures": ["scope:descriptive example"],
+    "symbols": [], "signs": [],
+    "messages": ["message:example mentions a correction without applying it"],
+    "implications": [], "provenance": []
+  },
+  "forbidden_inferences": ["historical:OPEN", "current_text:CLOSED", "message_effective:CLOSED"],
+  "required_unknowns": ["history_application:NOT_APPLICABLE"],
+  "properties": ["P-001", "P-004"],
+  "notes": ["Quoted correction syntax is descriptive evidence, not an edit instruction."]
+}

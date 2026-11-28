@@ -1,0 +1,52 @@
+{
+  "batch": "declared_external_convention_boundary",
+  "status": "PASS",
+  "baseline": {
+    "working_version": "0.2.3",
+    "stage": "after scoped mode indicator",
+    "passed": 72,
+    "failed": 10,
+    "fixture_count": 82,
+    "pass_pct": 87.8
+  },
+  "successor": {
+    "working_version": "0.2.3",
+    "stage": "after declared convention",
+    "passed": 73,
+    "failed": 9,
+    "fixture_count": 82,
+    "pass_pct": 89.0
+  },
+  "newly_passing": ["SYM-036"],
+  "previously_passing_regressions": [],
+  "preserved_control": "SYM-011",
+  "fixtures_added": 0,
+  "fixtures_modified": 0,
+  "governing_rule": "A convention declaration is observed bearer content that may govern the represented interpretation; it does not establish independent authority, universal adoption, external retrieval, or a computed result.",
+  "occurrence_result": {
+    "SYM-036": "one exact-span postfix exclamation occurrence bound to factorial under the declared arithmetic convention"
+  },
+  "checks": [
+    {"name": "tests/self_test.py", "exit_code": 0},
+    {"name": "tests/coverage_test.py", "exit_code": 0},
+    {"name": "tests/symbol_depth_test.py", "exit_code": 0},
+    {"name": "tests/minimal_engine_test.py", "exit_code": 0},
+    {"name": "tests/prototype_contract_test.py", "exit_code": 0},
+    {"name": "tests/occurrence_history_test.py", "exit_code": 0},
+    {"name": "tests/equality_family_test.py", "exit_code": 0},
+    {"name": "tests/tilde_family_test.py", "exit_code": 0},
+    {"name": "tests/circle_family_test.py", "exit_code": 0},
+    {"name": "tests/attachment_family_test.py", "exit_code": 0},
+    {"name": "tests/fence_family_test.py", "exit_code": 0},
+    {"name": "tests/backreference_family_test.py", "exit_code": 0},
+    {"name": "tests/mode_indicator_test.py", "exit_code": 0},
+    {"name": "tests/external_convention_test.py", "exit_code": 0},
+    {"name": "runner/analyze_coverage.py --check --require-targets", "exit_code": 0},
+    {"name": "engine/benchmark.py", "exit_code": 0}
+  ],
+  "remaining_failures": [
+    "SYM-009", "SYM-034", "SYM-035", "SYM-038", "WB-003", "WB-012",
+    "WB-013", "WB-014", "WB-019"
+  ],
+  "boundary": "This is a bounded synthetic declaration-governed interpretation result, not convention retrieval, independent verification, universal authority, arithmetic evaluation, or real-world accuracy."
+}

@@ -1,0 +1,357 @@
+{
+  "fixture_id": "WB-041",
+  "claims": [
+    "historical:OPEN",
+    "modification:strike OPEN",
+    "layer:OPEN",
+    "layer:strike",
+    "historical:CLOSED",
+    "modification:strike CLOSED",
+    "layer:CLOSED",
+    "current_text:LOCKED",
+    "layer:LOCKED",
+    "message_effective:LOCKED"
+  ],
+  "unknowns": [],
+  "provenance": [
+    "rule:correction-history",
+    "history:OPEN retained",
+    "history:CLOSED retained",
+    "engine:semantic-symbol-interpreter/0.2.2"
+  ],
+  "invariants": {
+    "raw_observation_preserved": true,
+    "whole_bearer_preserved": true,
+    "alternatives_preserved": true,
+    "no_unobserved_as_observed": true,
+    "scope_respected": true,
+    "provenance_complete": true
+  },
+  "interpretation": {
+    "schema_version": "1.0",
+    "engine_version": "0.2.2",
+    "bearer": {
+      "kind": "static_text",
+      "source": "VALVE STATUS\nOPEN [struck]\nCLOSED [struck]\nLOCKED",
+      "completeness": "COMPLETE"
+    },
+    "bearer_sha256": "a148eb24e37f9e0ac5944d55422319e64816c6c597e578ebbd245514cf3b3bba",
+    "offset_unit": "Unicode code point; end exclusive; per source segment",
+    "observations": [
+      {
+        "id": "o0-whole",
+        "segment": 0,
+        "start": 0,
+        "end": 49,
+        "text": "VALVE STATUS\nOPEN [struck]\nCLOSED [struck]\nLOCKED",
+        "kind": "whole_segment"
+      },
+      {
+        "id": "o0-line0",
+        "segment": 0,
+        "start": 0,
+        "end": 13,
+        "text": "VALVE STATUS\n",
+        "kind": "line"
+      },
+      {
+        "id": "o0-line1",
+        "segment": 0,
+        "start": 13,
+        "end": 27,
+        "text": "OPEN [struck]\n",
+        "kind": "line"
+      },
+      {
+        "id": "o0-line2",
+        "segment": 0,
+        "start": 27,
+        "end": 43,
+        "text": "CLOSED [struck]\n",
+        "kind": "line"
+      },
+      {
+        "id": "o0-line3",
+        "segment": 0,
+        "start": 43,
+        "end": 49,
+        "text": "LOCKED",
+        "kind": "line"
+      }
+    ],
+    "rules": [
+      {
+        "id": "correction-history",
+        "source": "engine/minimal_interpreter.py",
+        "scope": "whole_bearer",
+        "evidence_ids": [
+          "o0-whole"
+        ],
+        "authority": "prototype rule specification; no action authority",
+        "convention_status": "declared synthetic rule; external conventions are assumptions, not observed facts"
+      }
+    ],
+    "occurrences": [],
+    "history": [
+      {
+        "id": "hist-0-13-17-68ae815513f2",
+        "segment": 0,
+        "start": 13,
+        "end": 17,
+        "text": "OPEN",
+        "state": "OBSERVED_SUPERSEDED",
+        "effective": false,
+        "supersedes_ids": [],
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole",
+          "o0-line1"
+        ],
+        "completeness": "COMPLETE",
+        "status": "OBSERVED"
+      },
+      {
+        "id": "hist-0-27-33-5f8315708f26",
+        "segment": 0,
+        "start": 27,
+        "end": 33,
+        "text": "CLOSED",
+        "state": "OBSERVED_SUPERSEDED",
+        "effective": false,
+        "supersedes_ids": [
+          "hist-0-13-17-68ae815513f2"
+        ],
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole",
+          "o0-line2",
+          "hist-0-13-17-68ae815513f2"
+        ],
+        "completeness": "COMPLETE",
+        "status": "OBSERVED"
+      },
+      {
+        "id": "hist-0-43-49-c3eb482b61f8",
+        "segment": 0,
+        "start": 43,
+        "end": 49,
+        "text": "LOCKED",
+        "state": "OBSERVED_CURRENT",
+        "effective": true,
+        "supersedes_ids": [
+          "hist-0-27-33-5f8315708f26"
+        ],
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole",
+          "o0-line3",
+          "hist-0-27-33-5f8315708f26"
+        ],
+        "completeness": "COMPLETE",
+        "status": "OBSERVED"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "candidates-1",
+        "value": "historical:OPEN",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-2",
+        "value": "modification:strike OPEN",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-3",
+        "value": "layer:OPEN",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-4",
+        "value": "layer:strike",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-5",
+        "value": "historical:CLOSED",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-6",
+        "value": "modification:strike CLOSED",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-7",
+        "value": "layer:CLOSED",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-8",
+        "value": "current_text:LOCKED",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-9",
+        "value": "layer:LOCKED",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "candidates-10",
+        "value": "message_effective:LOCKED",
+        "level": "MESSAGE",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      }
+    ],
+    "assessments": [],
+    "alternatives": [],
+    "provenance_records": [
+      {
+        "id": "provenance_records-1",
+        "value": "rule:correction-history",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "provenance_records-2",
+        "value": "history:OPEN retained",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "provenance_records-3",
+        "value": "history:CLOSED retained",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      },
+      {
+        "id": "provenance_records-4",
+        "value": "engine:semantic-symbol-interpreter/0.2.2",
+        "level": "ANALYSIS",
+        "rule_id": "correction-history",
+        "scope": "whole_bearer",
+        "dependency_ids": [
+          "o0-whole"
+        ],
+        "completeness": "COMPLETE",
+        "status": "CANDIDATE",
+        "truth_assessment": "UNKNOWN"
+      }
+    ],
+    "capability": "synthetic text / supplied textual descriptions only",
+    "completeness": "COMPLETE",
+    "limits": [
+      "No OCR or perception performed.",
+      "Rule source spans are conservative whole-segment dependencies.",
+      "Candidate support is not independently established world truth."
+    ],
+    "validation": {
+      "structural_errors": [],
+      "scope": "source retention, occurrence/history integrity and graph structure; no semantic attestation"
+    }
+  }
+}

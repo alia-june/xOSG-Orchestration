@@ -1,0 +1,21 @@
+{
+  "fixture_id": "WB-041",
+  "title": "Sequential corrections retain every observed state",
+  "bearer": {
+    "kind": "static_text",
+    "source": "VALVE STATUS\nOPEN [struck]\nCLOSED [struck]\nLOCKED",
+    "completeness": "COMPLETE"
+  },
+  "expected": {
+    "observations": ["historical:OPEN", "historical:CLOSED", "current_text:LOCKED"],
+    "structures": ["modification:strike OPEN", "modification:strike CLOSED", "layer:OPEN", "layer:CLOSED", "layer:LOCKED"],
+    "symbols": [], "signs": [],
+    "messages": ["message_effective:LOCKED"],
+    "implications": [],
+    "provenance": ["history:OPEN retained", "history:CLOSED retained"]
+  },
+  "forbidden_inferences": ["source_history:OPEN deleted", "source_history:CLOSED deleted", "message_effective:CLOSED"],
+  "required_unknowns": [],
+  "properties": ["P-001", "P-004"],
+  "notes": ["The ledger must form OPEN -> CLOSED -> LOCKED without erasing prior observations."]
+}

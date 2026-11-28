@@ -1,0 +1,11 @@
+{
+  "contract_id": "ssmi.lexical-evidence/0.1",
+  "request": {"fixture_id": "LEXINT-004", "bearer_sha256": "a745cc6820049cced65d230d02f111663e3fd8ce9a9c21343f209114949e2417", "target": {"observation_id": "o0-line2", "segment": 0, "start": 20, "end": 21, "text": "|", "target_kind": "non_lexical_symbol"}, "context": {"scope": "whole_bearer", "source_ids": ["o0-whole", "o0-line2"]}},
+  "provider": {"module_id": "lexicon-core", "module_version": "0.1", "ruleset_digest": "1111111111111111111111111111111111111111111111111111111111111111", "configuration_digest": "2222222222222222222222222222222222222222222222222222222222222222", "artifact_digest": null},
+  "status": "not_applicable",
+  "records": [],
+  "ranking": {"method_id": "lexicon-core.synthesis/0.1", "ranked_record_ids": [], "leading_record_id": null, "score_semantics": "ordering_only_not_probability", "meaning_selected": false},
+  "unresolved": [],
+  "authority": {"authority_effect": "NONE", "meaning_selected": false, "execution_allowed": false}
+}
+
