@@ -22,3 +22,18 @@ supports.
 This is research publication, not deployment or operational instrumentation. The documented production gate remains locked, Alpha-Lock remains uncleared, and all eleven proof obligations and fourteen UNKNOWNs remain open. Earlier candidate statements such as publication held or no repository write are retained inside the immutable snapshot as historical preparation status; this directory entry records its publication.
 
 Start with the [proofs and unknowns](production%20gate/PROOFS_AND_UNKNOWNS.md) and [publication review](production%20gate/PUBLICATION_REVIEW.md) before relying on the historical results. No new license is assigned by this intake.
+
+### [SemioTrace](semiotrace/)
+
+SemioTrace v0.2.4 is an implementation-neutral research prototype for
+constructing provenance-bearing candidate interpretations from synthetic text
+bearers. It preserves whole-bearer context, alternatives, uncertainty, and
+evidence dependencies across candidate symbols, signs, messages, and
+implications. An optional lexical-evidence stage is kept separate from the base
+interpretation result.
+
+Its included harness exercises a synthetic fixture corpus, adversarial
+uncertainty states, loose/fuzzy mutations, and bounded exhaustion cases. Those
+tests establish behavior only within their declared fixtures and invariants;
+they do not establish OCR, visual perception, general document understanding,
+or real-world semantic correctness.

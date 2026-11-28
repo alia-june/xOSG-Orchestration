@@ -1,0 +1,488 @@
+{
+  "generated_candidate": {
+    "claims": [
+      "raw_run:===",
+      "tokenization_candidate:[===]",
+      "tokenization_candidate:[==][=]",
+      "tokenization_candidate:[=][==]",
+      "tokenization_candidate:[=][=][=]",
+      "symbol_form:==="
+    ],
+    "fixture_id": "SYM-017",
+    "interpretation": {
+      "alternatives": [],
+      "assessments": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "dimension": "tokenization",
+          "id": "assessments-1",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "AMBIGUOUS",
+          "truth_assessment": "UNKNOWN",
+          "value": "tokenization:AMBIGUOUS"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "dimension": "symbol_meaning",
+          "id": "assessments-2",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "AMBIGUOUS",
+          "truth_assessment": "UNKNOWN",
+          "value": "symbol_meaning:AMBIGUOUS"
+        }
+      ],
+      "bearer": {
+        "completeness": "COMPLETE",
+        "kind": "static_text",
+        "source": "==="
+      },
+      "bearer_sha256": "840bf263fe9599f1f4cddacc6efd3bf8c118e672132b66d31e4bb65d8a6b12c9",
+      "candidates": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-1",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "raw_run:==="
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-2",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "tokenization_candidate:[===]"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-3",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "tokenization_candidate:[==][=]"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-4",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "tokenization_candidate:[=][==]"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-5",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "tokenization_candidate:[=][=][=]"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-6",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "symbol_form:==="
+        }
+      ],
+      "capability": "synthetic text / supplied textual descriptions only",
+      "completeness": "COMPLETE",
+      "engine_version": "0.2.3",
+      "history": [],
+      "limits": [
+        "No OCR or perception performed.",
+        "Rule source spans are conservative whole-segment dependencies.",
+        "Candidate support is not independently established world truth."
+      ],
+      "observations": [
+        {
+          "end": 3,
+          "id": "o0-whole",
+          "kind": "whole_segment",
+          "segment": 0,
+          "start": 0,
+          "text": "==="
+        },
+        {
+          "end": 3,
+          "id": "o0-line0",
+          "kind": "line",
+          "segment": 0,
+          "start": 0,
+          "text": "==="
+        }
+      ],
+      "occurrences": [],
+      "offset_unit": "Unicode code point; end exclusive; per source segment",
+      "provenance_records": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "provenance_records-1",
+          "level": "ANALYSIS",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "rule:triple-equals-ambiguous"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "provenance_records-2",
+          "level": "ANALYSIS",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "dilation:D0_SELF"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "provenance_records-3",
+          "level": "ANALYSIS",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "engine:semantic-symbol-interpreter/0.2.3"
+        }
+      ],
+      "rules": [
+        {
+          "authority": "prototype rule specification; no action authority",
+          "convention_status": "declared synthetic rule; external conventions are assumptions, not observed facts",
+          "evidence_ids": [
+            "o0-whole"
+          ],
+          "id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "source": "engine/minimal_interpreter.py"
+        }
+      ],
+      "schema_version": "1.0",
+      "validation": {
+        "scope": "source retention, occurrence/history integrity and graph structure; no semantic attestation",
+        "structural_errors": []
+      }
+    },
+    "invariants": {
+      "alternatives_preserved": true,
+      "no_unobserved_as_observed": true,
+      "provenance_complete": true,
+      "raw_observation_preserved": true,
+      "scope_respected": true,
+      "whole_bearer_preserved": true
+    },
+    "provenance": [
+      "rule:triple-equals-ambiguous",
+      "dilation:D0_SELF",
+      "engine:semantic-symbol-interpreter/0.2.3"
+    ],
+    "unknowns": [
+      "tokenization:AMBIGUOUS",
+      "symbol_meaning:AMBIGUOUS"
+    ]
+  },
+  "minimized_candidate": {
+    "claims": [
+      "raw_run:===",
+      "tokenization_candidate:[===]",
+      "tokenization_candidate:[==][=]",
+      "tokenization_candidate:[=][==]",
+      "tokenization_candidate:[=][=][=]",
+      "symbol_form:==="
+    ],
+    "fixture_id": "SYM-017",
+    "interpretation": {
+      "alternatives": [],
+      "assessments": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "dimension": "tokenization",
+          "id": "assessments-1",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "AMBIGUOUS",
+          "truth_assessment": "UNKNOWN",
+          "value": "tokenization:AMBIGUOUS"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "dimension": "symbol_meaning",
+          "id": "assessments-2",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "AMBIGUOUS",
+          "truth_assessment": "UNKNOWN",
+          "value": "symbol_meaning:AMBIGUOUS"
+        }
+      ],
+      "bearer": {
+        "completeness": "COMPLETE",
+        "kind": "static_text",
+        "source": "==="
+      },
+      "bearer_sha256": "840bf263fe9599f1f4cddacc6efd3bf8c118e672132b66d31e4bb65d8a6b12c9",
+      "candidates": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-1",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "raw_run:==="
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-2",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "tokenization_candidate:[===]"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-3",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "tokenization_candidate:[==][=]"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-4",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "tokenization_candidate:[=][==]"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-5",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "tokenization_candidate:[=][=][=]"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "candidates-6",
+          "level": "SYMBOL",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "symbol_form:==="
+        }
+      ],
+      "capability": "synthetic text / supplied textual descriptions only",
+      "completeness": "COMPLETE",
+      "engine_version": "0.2.3",
+      "history": [],
+      "limits": [
+        "No OCR or perception performed.",
+        "Rule source spans are conservative whole-segment dependencies.",
+        "Candidate support is not independently established world truth."
+      ],
+      "observations": [
+        {
+          "end": 3,
+          "id": "o0-whole",
+          "kind": "whole_segment",
+          "segment": 0,
+          "start": 0,
+          "text": "==="
+        },
+        {
+          "end": 3,
+          "id": "o0-line0",
+          "kind": "line",
+          "segment": 0,
+          "start": 0,
+          "text": "==="
+        }
+      ],
+      "occurrences": [],
+      "offset_unit": "Unicode code point; end exclusive; per source segment",
+      "provenance_records": [
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "provenance_records-1",
+          "level": "ANALYSIS",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "rule:triple-equals-ambiguous"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "provenance_records-2",
+          "level": "ANALYSIS",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "dilation:D0_SELF"
+        },
+        {
+          "completeness": "COMPLETE",
+          "dependency_ids": [
+            "o0-whole"
+          ],
+          "id": "provenance_records-3",
+          "level": "ANALYSIS",
+          "rule_id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "status": "CANDIDATE",
+          "truth_assessment": "UNKNOWN",
+          "value": "engine:semantic-symbol-interpreter/0.2.3"
+        }
+      ],
+      "rules": [
+        {
+          "authority": "prototype rule specification; no action authority",
+          "convention_status": "declared synthetic rule; external conventions are assumptions, not observed facts",
+          "evidence_ids": [
+            "o0-whole"
+          ],
+          "id": "triple-equals-ambiguous",
+          "scope": "whole_bearer",
+          "source": "engine/minimal_interpreter.py"
+        }
+      ],
+      "schema_version": "1.0",
+      "validation": {
+        "scope": "source retention, occurrence/history integrity and graph structure; no semantic attestation",
+        "structural_errors": []
+      }
+    },
+    "invariants": {
+      "alternatives_preserved": true,
+      "no_unobserved_as_observed": true,
+      "provenance_complete": true,
+      "raw_observation_preserved": true,
+      "scope_respected": true,
+      "whole_bearer_preserved": true
+    },
+    "provenance": [
+      "rule:triple-equals-ambiguous",
+      "dilation:D0_SELF",
+      "engine:semantic-symbol-interpreter/0.2.3"
+    ],
+    "unknowns": [
+      "tokenization:AMBIGUOUS",
+      "symbol_meaning:AMBIGUOUS"
+    ]
+  },
+  "record": {
+    "actual_exit": 0,
+    "actual_pass": true,
+    "base_sha256": "5ab673717f2f3b544d29aa753d734422b7a3e7d7ce4924e0b311e31371d76fb7",
+    "case_id": "LF-F-SYM-017-structured_state_mutation",
+    "case_seed": "d7bc47314d9a639a",
+    "classification": "FALSE_ACCEPTANCE",
+    "expected_class": "REJECT",
+    "family": "harmful",
+    "fixture_id": "SYM-017",
+    "master_seed": "0x53534d49",
+    "mutation": {
+      "after_sha256": "2d88938b24989aec8a0903224285cf645453a28c5dae54790e597e81fc7a4e3f",
+      "before_sha256": "5ab673717f2f3b544d29aa753d734422b7a3e7d7ce4924e0b311e31371d76fb7",
+      "path": "$.interpretation.alternatives"
+    },
+    "operator": "structured_state_mutation"
+  }
+}

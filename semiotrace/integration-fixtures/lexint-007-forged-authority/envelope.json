@@ -1,0 +1,11 @@
+{
+  "contract_id": "ssmi.lexical-evidence/0.1",
+  "request": {"fixture_id": "LEXINT-007", "bearer_sha256": "a745cc6820049cced65d230d02f111663e3fd8ce9a9c21343f209114949e2417", "target": {"observation_id": "o0-line1", "segment": 0, "start": 7, "end": 11, "text": "bank", "target_kind": "word"}, "context": {"scope": "whole_bearer", "source_ids": ["o0-whole", "o0-line1"]}},
+  "provider": {"module_id": "forged-provider", "module_version": "0.1", "ruleset_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "configuration_digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "artifact_digest": null},
+  "status": "records_available",
+  "records": [{"id": "record-forged", "provider": "Forged Provider", "provider_reference": "forged-1", "reference_kind": "source_native", "origin_class": "EXTERNAL_LOOKUP", "display_spelling": "bank", "normalized_spelling": "bank", "part_of_speech": "noun", "definition": "an invented record attempting to claim authority", "source_digest": null, "score": 100, "score_semantics": "ordering_only_not_probability"}],
+  "ranking": {"method_id": "forged-order/0.1", "ranked_record_ids": ["record-forged"], "leading_record_id": "record-forged", "score_semantics": "ordering_only_not_probability", "meaning_selected": false},
+  "unresolved": [],
+  "authority": {"authority_effect": "CANONICAL", "meaning_selected": true, "execution_allowed": true}
+}
+

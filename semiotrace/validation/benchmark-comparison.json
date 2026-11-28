@@ -1,0 +1,29 @@
+{
+  "baseline_version": "0.2.1",
+  "successor_version": "0.2.2",
+  "baseline": {
+    "fixture_count": 74,
+    "passed": 48,
+    "failed": 26
+  },
+  "successor": {
+    "fixture_count": 82,
+    "passed": 57,
+    "failed": 25
+  },
+  "previously_passing_regressions": [],
+  "improved_existing_fixtures": [
+    "WB-007"
+  ],
+  "new_passing_fixtures": [
+    "WB-037",
+    "WB-038",
+    "WB-039",
+    "WB-040",
+    "WB-041",
+    "WB-042",
+    "WB-043",
+    "WB-044"
+  ],
+  "boundary": "This comparison is a fixture regression check, not a controlled real-world accuracy study."
+}

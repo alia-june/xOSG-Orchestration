@@ -1,0 +1,407 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SSMI structured interpretation extension 1.0",
+  "x-runtime-limits": {
+    "maximumInputBytes": 8388608,
+    "maximumJsonDepth": 64,
+    "maximumJsonNodes": 100000,
+    "maximumListItems": 10000,
+    "maximumStringCharacters": 1048576
+  },
+  "type": "object",
+  "required": [
+    "schema_version",
+    "engine_version",
+    "bearer",
+    "bearer_sha256",
+    "observations",
+    "occurrences",
+    "history",
+    "rules",
+    "candidates",
+    "assessments",
+    "alternatives",
+    "provenance_records",
+    "completeness",
+    "validation"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "engine_version": {
+      "type": "string"
+    },
+    "bearer": {
+      "type": "object",
+      "required": [
+        "kind",
+        "source"
+      ]
+    },
+    "bearer_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "segment",
+          "start",
+          "end",
+          "text",
+          "kind"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "whole_segment",
+              "line"
+            ]
+          },
+          "segment": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "occurrences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "segment", "start", "end", "text", "role",
+          "family_id", "family_value", "rule_id", "scope",
+          "dependency_ids", "completeness", "status"
+        ],
+        "properties": {
+          "id": {"type": "string", "pattern": "^occ-"},
+          "segment": {"type": "integer", "minimum": 0},
+          "start": {"type": "integer", "minimum": 0},
+          "end": {"type": "integer", "minimum": 0},
+          "text": {"type": "string"},
+          "role": {"type": "string"},
+          "family_id": {"type": "string"},
+          "family_value": {"type": "string"},
+          "rule_id": {"type": "string"},
+          "scope": {"const": "whole_bearer"},
+          "dependency_ids": {
+            "type": "array", "minItems": 1,
+            "items": {"type": "string"}
+          },
+          "completeness": {"type": "string"},
+          "status": {"const": "OBSERVED"}
+        }
+      }
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "segment", "start", "end", "text", "state", "effective",
+          "supersedes_ids", "rule_id", "scope", "dependency_ids",
+          "completeness", "status"
+        ],
+        "properties": {
+          "id": {"type": "string", "pattern": "^hist-"},
+          "segment": {"type": "integer", "minimum": 0},
+          "start": {"type": "integer", "minimum": 0},
+          "end": {"type": "integer", "minimum": 0},
+          "text": {"type": "string"},
+          "state": {
+            "enum": ["OBSERVED_SUPERSEDED", "OBSERVED_CURRENT", "OBSERVED_PROPOSED"]
+          },
+          "effective": {"type": "boolean"},
+          "supersedes_ids": {
+            "type": "array", "items": {"type": "string"}
+          },
+          "rule_id": {"type": "string"},
+          "scope": {"const": "whole_bearer"},
+          "dependency_ids": {
+            "type": "array", "minItems": 1,
+            "items": {"type": "string"}
+          },
+          "completeness": {"type": "string"},
+          "status": {"type": "string"}
+        }
+      }
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "source",
+          "scope",
+          "evidence_ids",
+          "authority",
+          "convention_status"
+        ]
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "value",
+          "level",
+          "rule_id",
+          "scope",
+          "dependency_ids",
+          "completeness",
+          "status",
+          "truth_assessment"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "ANALYSIS",
+              "SYMBOL",
+              "SIGN",
+              "MESSAGE",
+              "IMPLICATION"
+            ]
+          },
+          "rule_id": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "completeness": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "truth_assessment": {
+            "type": "string"
+          },
+          "dependency_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "value",
+          "level",
+          "rule_id",
+          "scope",
+          "dependency_ids",
+          "completeness",
+          "status",
+          "truth_assessment"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "ANALYSIS",
+              "SYMBOL",
+              "SIGN",
+              "MESSAGE",
+              "IMPLICATION"
+            ]
+          },
+          "rule_id": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "completeness": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "truth_assessment": {
+            "type": "string"
+          },
+          "dependency_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "value",
+          "level",
+          "rule_id",
+          "scope",
+          "dependency_ids",
+          "completeness",
+          "status",
+          "truth_assessment"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "ANALYSIS",
+              "SYMBOL",
+              "SIGN",
+              "MESSAGE",
+              "IMPLICATION"
+            ]
+          },
+          "rule_id": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "completeness": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "truth_assessment": {
+            "type": "string"
+          },
+          "dependency_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "provenance_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "value",
+          "level",
+          "rule_id",
+          "scope",
+          "dependency_ids",
+          "completeness",
+          "status",
+          "truth_assessment"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "ANALYSIS",
+              "SYMBOL",
+              "SIGN",
+              "MESSAGE",
+              "IMPLICATION"
+            ]
+          },
+          "rule_id": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "completeness": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "truth_assessment": {
+            "type": "string"
+          },
+          "dependency_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "lexical_evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "lexical-evidence-result.schema.json"
+      }
+    },
+    "validation": {
+      "type": "object",
+      "required": [
+        "structural_errors",
+        "scope"
+      ]
+    },
+    "completeness": {
+      "type": "string"
+    }
+  }
+}

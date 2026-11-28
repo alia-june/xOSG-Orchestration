@@ -1,0 +1,6 @@
+{
+  "fixture_id": "LEXINT-003",
+  "title": "Integrated explicit lexical conflict",
+  "bearer": {"kind": "static_text", "source": "NOTICE\nbank deposit\n|", "completeness": "COMPLETE"},
+  "notes": ["Synthetic integration input; contains no expected answer fields."]
+}

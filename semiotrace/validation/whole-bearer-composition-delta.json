@@ -1,0 +1,61 @@
+{
+  "batch": "bounded_whole_bearer_composition",
+  "status": "PASS",
+  "baseline": {
+    "working_version": "0.2.3",
+    "stage": "after structural markers",
+    "passed": 77,
+    "failed": 5,
+    "fixture_count": 82,
+    "pass_pct": 93.9
+  },
+  "successor": {
+    "working_version": "0.2.3",
+    "stage": "after whole-bearer composition",
+    "passed": 82,
+    "failed": 0,
+    "fixture_count": 82,
+    "pass_pct": 100.0
+  },
+  "newly_passing": ["WB-003", "WB-012", "WB-013", "WB-014", "WB-019"],
+  "previously_passing_regressions": [],
+  "fixtures_added": 0,
+  "fixtures_modified": 0,
+  "governing_rules": {
+    "WB-003": "The supplied complete static-text layout must contain the full EXIT, upward-arrow stem and DOOR arrangement before a directional assembly is emitted.",
+    "WB-012": "The explicit uppercase X=CLOSED legend binds only within the supplied STATUS region; lowercase formula x remains a distinct occurrence and does not inherit CLOSED.",
+    "WB-013": "The supplied COMPLETE_AS_SET multi-bearer pair must contain SEE REVERSE on bearer A and both hazard and respirator text on bearer B before continuation, warning and protective-action candidates are emitted.",
+    "WB-014": "The three supplied blank-line-delimited blocks remain three message groups on one bearer; no one-bearer/one-message cardinality is imposed.",
+    "WB-019": "The explicit large-logo description establishes visual salience while the supplied pressure warning and prohibition establish operational priority; size alone does not establish operational importance."
+  },
+  "structured_results": {
+    "WB-003": "one exact-span upward-arrow occurrence linked to the up-arrow symbol family and the complete directional assembly",
+    "WB-012": "two exact-span uppercase X occurrences share one family while the lowercase formula x retains a distinct family and role",
+    "WB-013": "both whole source segments are preserved and the protective-action implication depends on emitted message evidence",
+    "WB-014": "navigation, truck restriction and speed remain separate message groups and messages",
+    "WB-019": "visual salience and operational warning priority remain separate claims"
+  },
+  "checks": [
+    {"name": "tests/attachment_family_test.py", "exit_code": 0},
+    {"name": "tests/backreference_family_test.py", "exit_code": 0},
+    {"name": "tests/circle_family_test.py", "exit_code": 0},
+    {"name": "tests/coverage_test.py", "exit_code": 0},
+    {"name": "tests/equality_family_test.py", "exit_code": 0},
+    {"name": "tests/external_convention_test.py", "exit_code": 0},
+    {"name": "tests/fence_family_test.py", "exit_code": 0},
+    {"name": "tests/legend_scope_test.py", "exit_code": 0},
+    {"name": "tests/minimal_engine_test.py", "exit_code": 0},
+    {"name": "tests/mode_indicator_test.py", "exit_code": 0},
+    {"name": "tests/occurrence_history_test.py", "exit_code": 0},
+    {"name": "tests/prototype_contract_test.py", "exit_code": 0},
+    {"name": "tests/self_test.py", "exit_code": 0},
+    {"name": "tests/structural_marker_test.py", "exit_code": 0},
+    {"name": "tests/symbol_depth_test.py", "exit_code": 0},
+    {"name": "tests/tilde_family_test.py", "exit_code": 0},
+    {"name": "tests/whole_bearer_composition_test.py", "exit_code": 0},
+    {"name": "runner/analyze_coverage.py --check --require-targets", "exit_code": 0},
+    {"name": "engine/benchmark.py", "exit_code": 0}
+  ],
+  "remaining_failures": [],
+  "boundary": "This is 82/82 only for the supplied synthetic fixture suite. It is not general spatial reasoning, region discovery, document linking, legend parsing, natural-language interpretation, OCR, perception, operational-priority inference or real-world accuracy."
+}

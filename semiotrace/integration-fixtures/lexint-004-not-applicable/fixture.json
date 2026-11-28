@@ -1,0 +1,6 @@
+{
+  "fixture_id": "LEXINT-004",
+  "title": "Integrated lexical analysis not applicable",
+  "bearer": {"kind": "static_text", "source": "NOTICE\nbank deposit\n|", "completeness": "COMPLETE"},
+  "notes": ["Synthetic integration input; contains no expected answer fields."]
+}

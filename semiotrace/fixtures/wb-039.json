@@ -1,0 +1,20 @@
+{
+  "fixture_id": "WB-039",
+  "title": "Operative and quoted occurrences remain distinct",
+  "bearer": {
+    "kind": "static_text",
+    "source": "NOTICE: STOP\nEXAMPLE: \"STOP\"",
+    "completeness": "COMPLETE"
+  },
+  "expected": {
+    "observations": ["occurrence:STOP#operative", "occurrence:STOP#quoted"],
+    "structures": ["symbol_family:STOP", "role:STOP#operative=directive", "role:STOP#quoted=descriptive_quote"],
+    "symbols": [], "signs": [],
+    "messages": ["message:stop directive observed", "message:example quotes STOP"],
+    "implications": [], "provenance": []
+  },
+  "forbidden_inferences": ["implication:quoted STOP activates directive", "occurrence_merge:STOP#operative=STOP#quoted"],
+  "required_unknowns": [],
+  "properties": ["P-001"],
+  "notes": ["The descriptive occurrence is not promoted to operative force."]
+}

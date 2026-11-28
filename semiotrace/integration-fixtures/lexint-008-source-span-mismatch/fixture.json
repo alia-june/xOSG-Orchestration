@@ -1,0 +1,6 @@
+{
+  "fixture_id": "LEXINT-008",
+  "title": "Reject lexical source-span mismatch",
+  "bearer": {"kind": "static_text", "source": "NOTICE\nbank deposit\n|", "completeness": "COMPLETE"},
+  "notes": ["Synthetic adversarial integration input; must be rejected atomically."]
+}

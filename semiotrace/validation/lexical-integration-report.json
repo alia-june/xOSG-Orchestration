@@ -1,0 +1,93 @@
+{
+  "report_version": "1.0",
+  "recorded_at": "2026-11-28",
+  "release": "SemioTrace v0.2.4",
+  "engine": "semantic-symbol-interpreter/0.2.4",
+  "status": "PASS",
+  "scope": "Synthetic whole-bearer interpretation with optional caller-supplied ssmi.lexical-evidence/0.1 augmentation; no perception, live lookup, meaning selection or execution authority.",
+  "source_preservation": {
+    "inherited_fixture_count": 94,
+    "inherited_fixture_aggregate_sha256": "2f20fd2f442783b49dc794f5e2a877a23f1c776273dc2ce5be5b70a56391c95a",
+    "inherited_fixtures_byte_identical": true,
+    "release_v0_2_3_modified": false,
+    "standalone_adapter_modified": false
+  },
+  "test_scripts": {
+    "total": 30,
+    "passed": 30,
+    "failed": 0,
+    "inherited_scripts": 25,
+    "new_scripts": 5
+  },
+  "adapter_unit_tests": {
+    "total": 19,
+    "passed": 19,
+    "failed": 0
+  },
+  "benchmark": {
+    "all": {"fixtures": 94, "passed": 82, "failed": 12, "pass_pct": 87.2},
+    "original_sym_wb": {"fixtures": 82, "passed": 82, "failed": 0, "pass_pct": 100.0},
+    "locked_nfx": {"fixtures": 12, "passed": 0, "failed": 12, "pass_pct": 0.0}
+  },
+  "integration_cases": [
+    {"case_id": "LEXINT-001", "case": "single-record", "expected": "ACCEPT", "observed_status": "AVAILABLE", "result": "PASS"},
+    {"case_id": "LEXINT-002", "case": "collision", "expected": "ACCEPT", "observed_status": "COLLISION", "assessment": "AMBIGUOUS", "result": "PASS"},
+    {"case_id": "LEXINT-003", "case": "explicit-conflict", "expected": "ACCEPT", "observed_status": "CONFLICTED", "conflicted_alternatives": 2, "result": "PASS"},
+    {"case_id": "LEXINT-004", "case": "not-applicable", "expected": "ACCEPT", "observed_status": "NOT_APPLICABLE", "truth_assessment": "NOT_APPLICABLE", "result": "PASS"},
+    {"case_id": "LEXINT-005", "case": "unresolved", "expected": "ACCEPT", "observed_status": "UNRESOLVED", "exact_unresolved_regions": 1, "result": "PASS"},
+    {"case_id": "LEXINT-006", "case": "partial-evidence", "expected": "ACCEPT", "observed_status": "AVAILABLE", "records": 1, "exact_unresolved_regions": 1, "result": "PASS"},
+    {"case_id": "LEXINT-007", "case": "forged-authority", "expected": "REJECT", "exit_code": 2, "error_code": "authority_effect_violation", "result": "PASS"},
+    {"case_id": "LEXINT-008", "case": "source-span-mismatch", "expected": "REJECT", "exit_code": 2, "error_code": "target_span_text_mismatch", "result": "PASS"}
+  ],
+  "integration_invariants": {
+    "base_interpretation_completes_first": true,
+    "bearer_preserved": true,
+    "observations_preserved": true,
+    "history_preserved": true,
+    "existing_claims_preserved": true,
+    "lexical_definitions_added_to_claims": false,
+    "repeat_envelope_idempotent": true,
+    "distinct_envelopes_append_in_order": true,
+    "invalid_later_envelope_exposes_partial_output": false,
+    "authority_effect": "NONE",
+    "meaning_selected": false,
+    "execution_allowed": false,
+    "score_semantics": "ordering_only_not_probability"
+  },
+  "assurance_campaigns": {
+    "loose_fuzzy": {
+      "status": "PASS",
+      "total_rows": 1492,
+      "executed_cases": 1388,
+      "not_applicable_cases": 104,
+      "false_acceptances": 0,
+      "false_rejections": 0
+    },
+    "bounded_exhaustion": {
+      "status": "PASS",
+      "planned_cases": 10547,
+      "executed_cases": 10547,
+      "discrepancies": 0
+    }
+  },
+  "schema_validation": {
+    "draft": "2020-12",
+    "envelope_schema": "PASS",
+    "lexical_result_schema": "PASS",
+    "candidate_result_reference_resolution": "PASS",
+    "forged_authority_schema_rejection": "PASS",
+    "source_span_cross_document_runtime_rejection": "PASS"
+  },
+  "archive_validation": {
+    "archive_members": 281,
+    "manifest_payload_files": 280,
+    "path_safety": "PASS",
+    "path_set": "PASS",
+    "payload_sizes": "PASS",
+    "payload_hashes": "PASS",
+    "extracted_test_scripts": 30,
+    "extracted_test_scripts_passed": 30,
+    "zip_hash_location": "Reported externally because an archive cannot contain its own stable hash."
+  },
+  "proof_boundary": "These local deterministic tests establish only the recorded synthetic contract behavior. They do not establish lexical truth, provider authenticity, real-world perception, unrestricted interpretation, safety or authority to act."
+}

@@ -1,0 +1,6 @@
+{
+  "fixture_id": "LEXINT-005",
+  "title": "Integrated unresolved lexical evidence",
+  "bearer": {"kind": "static_text", "source": "NOTICE\nbank deposit\n|", "completeness": "COMPLETE"},
+  "notes": ["Synthetic integration input; contains no expected answer fields."]
+}

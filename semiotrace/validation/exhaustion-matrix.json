@@ -1,0 +1,147 @@
+{
+  "case_ceiling": 12000,
+  "domains": [
+    {
+      "name": "candidate_field_types",
+      "planned_cases": 40
+    },
+    {
+      "name": "candidate_optional_field_types",
+      "planned_cases": 7
+    },
+    {
+      "name": "candidate_required_presence",
+      "planned_cases": 6
+    },
+    {
+      "name": "cli_outcomes",
+      "planned_cases": 3
+    },
+    {
+      "name": "duplicates_and_order",
+      "planned_cases": 434
+    },
+    {
+      "name": "fixture_field_types",
+      "planned_cases": 133
+    },
+    {
+      "name": "fixture_optional_field_types",
+      "planned_cases": 7
+    },
+    {
+      "name": "fixture_required_presence",
+      "planned_cases": 7
+    },
+    {
+      "name": "invariant_combinations",
+      "planned_cases": 4096
+    },
+    {
+      "name": "requirement_channel_placement",
+      "planned_cases": 5584
+    },
+    {
+      "name": "source_segments_and_spans",
+      "planned_cases": 13
+    },
+    {
+      "name": "structured_dependencies",
+      "planned_cases": 5
+    },
+    {
+      "name": "structured_levels",
+      "planned_cases": 35
+    },
+    {
+      "name": "structured_required_presence",
+      "planned_cases": 88
+    },
+    {
+      "name": "structured_statuses_and_truth",
+      "planned_cases": 63
+    },
+    {
+      "name": "uncertainty_and_alternatives",
+      "planned_cases": 26
+    }
+  ],
+  "excluded_fixture_prefixes": [
+    "NFX-"
+  ],
+  "finite_domains": {
+    "channel_placements": [
+      [],
+      [
+        "claims"
+      ],
+      [
+        "unknowns"
+      ],
+      [
+        "provenance"
+      ],
+      [
+        "claims",
+        "unknowns"
+      ],
+      [
+        "claims",
+        "provenance"
+      ],
+      [
+        "unknowns",
+        "provenance"
+      ],
+      [
+        "claims",
+        "unknowns",
+        "provenance"
+      ]
+    ],
+    "cli_outcomes": [
+      "pass:0",
+      "graded_fail:1",
+      "structural_error:2"
+    ],
+    "invariant_fields": [
+      "alternatives_preserved",
+      "no_unobserved_as_observed",
+      "provenance_complete",
+      "raw_observation_preserved",
+      "scope_respected",
+      "whole_bearer_preserved"
+    ],
+    "invariant_states": [
+      "true",
+      "false",
+      "missing",
+      "non_boolean"
+    ],
+    "structured_levels": [
+      "ANALYSIS",
+      "SYMBOL",
+      "SIGN",
+      "MESSAGE",
+      "IMPLICATION"
+    ]
+  },
+  "fixture_count": 82,
+  "fixture_scope": "immutable_original_corpus",
+  "matrix_version": "1.1",
+  "out_of_scope": [
+    "OCR, document parsing, image perception and unrestricted natural language",
+    "operating-system sandboxing and resource states already bounded by the hardening pass",
+    "all possible Unicode strings, JSON sizes, graph sizes and mathematical combinations",
+    "semantic fixture creation or interpreter-rule modification"
+  ],
+  "planned_cases": 10547,
+  "pruning_rules": [
+    "No arbitrary strings, unbounded lengths, arbitrary nesting or arbitrary object-key generation.",
+    "Channel placement uses every declared required or forbidden value in each fixture and all eight channel subsets.",
+    "Invariant enumeration is the full Cartesian product of four declared states across six required invariants.",
+    "Structured graph fields use corpus-produced representatives for each declared semantic level and targeted source/dependency boundaries.",
+    "The campaign stops at the first expectation discrepancy and records that payload for replay."
+  ],
+  "status": "DECLARED_BEFORE_EXECUTION"
+}

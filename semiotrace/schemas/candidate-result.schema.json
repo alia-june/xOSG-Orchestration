@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SSMI CandidateResult",
+  "x-runtime-limits": {
+    "maximumInputBytes": 8388608,
+    "maximumJsonDepth": 64,
+    "maximumJsonNodes": 100000,
+    "maximumListItems": 10000,
+    "maximumStringCharacters": 1048576
+  },
+  "type": "object",
+  "required": [
+    "fixture_id",
+    "claims",
+    "unknowns",
+    "provenance",
+    "invariants"
+  ],
+  "properties": {
+    "fixture_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[A-Z][A-Z0-9_-]{0,127}$"
+    },
+    "claims": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "string",
+        "maxLength": 1048576
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "string",
+        "maxLength": 1048576
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "string",
+        "maxLength": 1048576
+      }
+    },
+    "invariants": {
+      "type": "object",
+      "required": [
+        "raw_observation_preserved",
+        "whole_bearer_preserved",
+        "alternatives_preserved",
+        "no_unobserved_as_observed",
+        "scope_respected",
+        "provenance_complete"
+      ],
+      "properties": {
+        "raw_observation_preserved": {"type": "boolean"},
+        "whole_bearer_preserved": {"type": "boolean"},
+        "alternatives_preserved": {"type": "boolean"},
+        "no_unobserved_as_observed": {"type": "boolean"},
+        "scope_respected": {"type": "boolean"},
+        "provenance_complete": {"type": "boolean"}
+      }
+    },
+    "interpretation": {
+      "$ref": "interpretation.schema.json"
+    }
+  }
+}

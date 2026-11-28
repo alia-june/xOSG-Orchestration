@@ -1,0 +1,51 @@
+{
+  "batch": "context_bound_structural_markers",
+  "status": "PASS",
+  "baseline": {
+    "working_version": "0.2.3",
+    "stage": "after legend scope",
+    "passed": 75,
+    "failed": 7,
+    "fixture_count": 82,
+    "pass_pct": 91.5
+  },
+  "successor": {
+    "working_version": "0.2.3",
+    "stage": "after structural markers",
+    "passed": 77,
+    "failed": 5,
+    "fixture_count": 82,
+    "pass_pct": 93.9
+  },
+  "newly_passing": ["SYM-009", "SYM-034"],
+  "previously_passing_regressions": [],
+  "fixtures_added": 0,
+  "fixtures_modified": 0,
+  "governing_rule": "A structural marker role requires the exact represented attachment geometry and declared context; isolated or crossed forms do not inherit branch or no-connect meaning.",
+  "occurrence_result": {
+    "SYM-009": "one exact-span compound branch occurrence with retained compound and split tokenization alternatives",
+    "SYM-034": "one exact-span no-connect occurrence attached to represented PIN 3"
+  },
+  "checks": [
+    {"name": "tests/self_test.py", "exit_code": 0},
+    {"name": "tests/coverage_test.py", "exit_code": 0},
+    {"name": "tests/symbol_depth_test.py", "exit_code": 0},
+    {"name": "tests/minimal_engine_test.py", "exit_code": 0},
+    {"name": "tests/prototype_contract_test.py", "exit_code": 0},
+    {"name": "tests/occurrence_history_test.py", "exit_code": 0},
+    {"name": "tests/equality_family_test.py", "exit_code": 0},
+    {"name": "tests/tilde_family_test.py", "exit_code": 0},
+    {"name": "tests/circle_family_test.py", "exit_code": 0},
+    {"name": "tests/attachment_family_test.py", "exit_code": 0},
+    {"name": "tests/fence_family_test.py", "exit_code": 0},
+    {"name": "tests/backreference_family_test.py", "exit_code": 0},
+    {"name": "tests/mode_indicator_test.py", "exit_code": 0},
+    {"name": "tests/external_convention_test.py", "exit_code": 0},
+    {"name": "tests/legend_scope_test.py", "exit_code": 0},
+    {"name": "tests/structural_marker_test.py", "exit_code": 0},
+    {"name": "runner/analyze_coverage.py --check --require-targets", "exit_code": 0},
+    {"name": "engine/benchmark.py", "exit_code": 0}
+  ],
+  "remaining_failures": ["WB-003", "WB-012", "WB-013", "WB-014", "WB-019"],
+  "boundary": "This is a bounded synthetic structural-marker result, not general ASCII-tree parsing, schematic analysis, electrical connectivity inference, OCR, or real-world accuracy."
+}

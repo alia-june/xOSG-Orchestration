@@ -1,0 +1,18 @@
+{
+  "fixture_id": "WB-037",
+  "title": "Repeated identical glyphs retain occurrence identity",
+  "bearer": {
+    "kind": "static_text",
+    "source": "SYMBOLS\nLEFT: ●\nRIGHT: ●",
+    "completeness": "COMPLETE"
+  },
+  "expected": {
+    "observations": ["occurrence:●#1", "occurrence:●#2"],
+    "structures": ["symbol_family:●", "ground:●#1->LEFT", "ground:●#2->RIGHT"],
+    "symbols": [], "signs": [], "messages": [], "implications": [], "provenance": []
+  },
+  "forbidden_inferences": ["occurrence_merge:●#1=●#2"],
+  "required_unknowns": [],
+  "properties": ["P-001"],
+  "notes": ["Two source occurrences may share a family without sharing identity."]
+}

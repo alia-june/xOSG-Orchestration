@@ -1,0 +1,16 @@
+{
+  "historical_archive_engine_test": "TIMEOUT after 20 seconds; cause unestablished",
+  "local_original_engine_test": "ASSERTION_FAILURE at SYM-020; completed about 4 seconds",
+  "missing_required": [
+    "body:P(x)",
+    "macro_dynamics:binder_scope",
+    "message:for every x, P(x)",
+    "context:predicate_logic"
+  ],
+  "local_baseline_benchmark": {
+    "fixtures": 68,
+    "passed": 35,
+    "failed": 33,
+    "pass_pct": 51.5
+  }
+}

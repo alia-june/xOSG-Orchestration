@@ -1,0 +1,152 @@
+{
+  "pass": "harness_hardening",
+  "status": "PASS",
+  "working_version": "0.2.3",
+  "date": "2026-11-18",
+  "limits": {
+    "maximum_input_bytes": 8388608,
+    "maximum_json_depth": 64,
+    "maximum_json_nodes": 100000,
+    "maximum_list_items": 10000,
+    "maximum_string_characters": 1048576,
+    "maximum_fixture_id_characters": 128,
+    "maximum_diagnostic_characters": 4096,
+    "engine_validator_timeout_seconds": 10
+  },
+  "fixture_id_contract": {
+    "pattern": "^[A-Z][A-Z0-9_-]{0,127}$",
+    "resolved_path_must_be_direct_child_of": "fixtures",
+    "loaded_internal_id_must_match_requested_id": true
+  },
+  "findings": [
+    {
+      "id": "HH-001",
+      "status": "HARDENED",
+      "title": "Fixture resolution accepted identifiers before an explicit containment grammar",
+      "correction": "Fixture IDs now use a bounded uppercase ASCII grammar, resolve only to direct fixture-directory children, and retain exact internal identity agreement.",
+      "replay": "tests/harness_hardening_test.py unsafe identifier cases"
+    },
+    {
+      "id": "HH-002",
+      "status": "HARDENED",
+      "title": "Default JSON parsing could accept duplicate keys and non-standard numeric constants",
+      "correction": "Duplicate object keys, NaN, Infinity and -Infinity are rejected before document-type detection.",
+      "replay": "tests/harness_hardening_test.py strict JSON cases"
+    },
+    {
+      "id": "HH-003",
+      "status": "HARDENED",
+      "title": "Input bytes and parsed JSON structure had no declared finite limits",
+      "correction": "The validator enforces input bytes, iterative JSON depth, node, list and string limits with controlled code-2 JSON errors.",
+      "replay": "tests/harness_hardening_test.py size, depth, node, list and string cases"
+    },
+    {
+      "id": "HH-004",
+      "status": "HARDENED",
+      "title": "Invalid UTF-8 and parser recursion failures needed bounded error envelopes",
+      "correction": "Input bytes are decoded as strict UTF-8 and parser ValueError or RecursionError outcomes are converted to bounded structured diagnostics.",
+      "replay": "tests/harness_hardening_test.py invalid encoding and nested input cases"
+    },
+    {
+      "id": "HH-005",
+      "status": "HARDENED",
+      "title": "Diagnostic strings and structures had no shared output bound",
+      "correction": "Validator diagnostics use bounded strings, bounded collection item counts and bounded diagnostic depth. Benchmark engine and validator process errors retain at most 4096 characters and mark truncation.",
+      "replay": "tests/harness_hardening_test.py engine and validator diagnostic cases"
+    },
+    {
+      "id": "HH-006",
+      "status": "CONTRACT_LOCKED",
+      "title": "Unknown extension-field behavior was not explicitly hardened",
+      "correction": "Unknown top-level candidate metadata and unknown invariant names remain allowed but nonauthoritative. Unknown expected fixture categories remain rejected.",
+      "replay": "tests/harness_hardening_test.py extension and invented expected-category cases"
+    },
+    {
+      "id": "HH-007",
+      "status": "HARDENED",
+      "title": "Evidence-cycle detection used recursive traversal",
+      "correction": "The trace inspector now uses iterative depth-first cycle detection. A valid 1500-node dependency chain passes while an explicit back-edge fails.",
+      "replay": "tests/harness_hardening_test.py long-chain and cycle cases"
+    },
+    {
+      "id": "HH-008",
+      "status": "HARDENED",
+      "title": "Graph completeness and history lineage dependencies were not independently compared",
+      "correction": "Graph completeness must equal preserved bearer completeness, and each history supersession ID must also be retained as a dependency.",
+      "replay": "tests/harness_hardening_test.py graph completeness and history lineage cases"
+    },
+    {
+      "id": "HH-009",
+      "status": "HARDENED",
+      "title": "Benchmark report-write and external-diagnostic failures needed explicit containment tests",
+      "correction": "Oversized engine and validator diagnostics are truncated with markers; an invalid report destination returns controlled JSON code 2 without a traceback.",
+      "replay": "tests/harness_hardening_test.py benchmark diagnostic and blocked-output cases"
+    },
+    {
+      "id": "HH-010",
+      "status": "COVERED",
+      "title": "Required field locations needed a bounded malformed-type matrix",
+      "correction": "Candidate, invariant, fixture, bearer and expected-category fields are exercised against invalid scalar and container types.",
+      "replay": "tests/harness_hardening_test.py malformed-type matrix"
+    }
+  ],
+  "structured_forgery_coverage": [
+    "bearer hash mismatch",
+    "preserved source mismatch",
+    "observation span forgery",
+    "occurrence text forgery",
+    "occurrence span forgery",
+    "occurrence ID forgery",
+    "occurrence family forgery",
+    "missing rule",
+    "missing dependency",
+    "self dependency",
+    "multi-node dependency cycle",
+    "graph completeness mismatch",
+    "candidate scope forgery",
+    "implication semantic dependency removal",
+    "history state forgery",
+    "history self-supersession",
+    "history lineage dependency omission",
+    "conflict alternative collapse",
+    "NOT_APPLICABLE flattened to false",
+    "flat and structured projection mismatch"
+  ],
+  "checks": {
+    "regression_scripts": 21,
+    "regression_scripts_passed": 21,
+    "hardening_test": "PASS",
+    "benchmark_fixture_count": 82,
+    "benchmark_passed": 82,
+    "benchmark_failed": 0,
+    "distinct_fixture_ids": 82,
+    "distinct_fixture_files": 82,
+    "misclassified_rows": 0,
+    "unverified_rows": 0,
+    "previously_passing_regressions": []
+  },
+  "preservation": {
+    "fixtures_modified": 0,
+    "semantic_engine_rules_modified": 0,
+    "coverage_annotations_modified": 0,
+    "interpreter_sha256": "ae3a0f18ec27b9747ebea8e023c292dedd5dd481ec1d4500c4ed1e983746873b",
+    "fixture_set_sha256": "938eb1c435b15640bd452fa4dedcde80d3a4a4bdf98832cc57aef9f8d4bb1874",
+    "fixture_coverage_sha256": "4e343db6560429d20c36f516c25264283c2659d461b664358243c229af023af3",
+    "taxonomy_sha256": "a37c2dad950c0226ef023c95882ef27a7ab78b5e1c14ea7c97fec6f5127fa7d6",
+    "symbol_families_sha256": "77a2ecdb391334d9a290ff852bd03ef206ebf55b359fbd613d047b561a21fcde"
+  },
+  "changed_artifact_hashes": {
+    "runner/run_validation.py": "0b33c96985fe490fbfc09a14363a7a6f72b6d9aae227c088238dc5872f78f098",
+    "engine/trace.py": "9fa2b274329c1f92dee5452e05493976a310f7760e95b9e6c712c68a426f07f9",
+    "engine/benchmark.py": "c4cdae222efb7977c0a450439db7204734c834381848a716a7cf99fd07a559b6",
+    "engine/benchmark-report.json": "d732fe0c18a73b1f28b35fbd4f91e1c18564785422b2bfa0598395580168c527",
+    "engine/benchmark-report.md": "8eb861ef923d3aa41bf0ff3225e6a97c0f4f8cad776a57ccafcb936e1af6c17c",
+    "schemas/candidate-result.schema.json": "982be1ae46443aa5775d2f7540654bf046d7f1429f476c53caf3ddd5c31288a2",
+    "schemas/validation-case.schema.json": "212971dae0b90cdd6fd270fb729c70208e91256b1acef152ff60e0d20ec415bf",
+    "schemas/interpretation.schema.json": "a4e2d05b20389a5aae7c9fe421adce46571c5d4b5d23572a9a9c86c4c11d4a90",
+    "tests/harness_hardening_test.py": "8620e0120c6060a3331e2d55aa214459956e6dd4771a7f6adafb8b9e6ca92213",
+    "tests/harness_correctness_test.py": "5621e814297e900ff24f8b84fbe09f5915bd3cbac65a1258ff708bf566393656",
+    "TODO.md": "8f1a98b9a25c03b921c321d984b0a1946730d13981aa38acbabf2552b9fd9cb6"
+  },
+  "boundary": "This hardening result applies to the declared synthetic-harness limits and replay cases. It is not randomized fuzzing, exhaustive input-state proof, operating-system sandboxing, document parser hardening, OCR, perception or real-world validation."
+}

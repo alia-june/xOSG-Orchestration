@@ -1,0 +1,50 @@
+[
+  {
+    "check": "tests/self_test.py",
+    "exit_code": 0,
+    "seconds": 0.369,
+    "stdout": "self-test: PASS\n",
+    "stderr": ""
+  },
+  {
+    "check": "tests/coverage_test.py",
+    "exit_code": 0,
+    "seconds": 0.204,
+    "stdout": "coverage-test: PASS\n",
+    "stderr": ""
+  },
+  {
+    "check": "tests/symbol_depth_test.py",
+    "exit_code": 0,
+    "seconds": 0.208,
+    "stdout": "symbol-depth-test: PASS\n",
+    "stderr": ""
+  },
+  {
+    "check": "tests/minimal_engine_test.py",
+    "exit_code": 0,
+    "seconds": 6.674,
+    "stdout": "minimal engine regression: PASS\n",
+    "stderr": ""
+  },
+  {
+    "check": "tests/prototype_contract_test.py",
+    "exit_code": 0,
+    "seconds": 0.537,
+    "stdout": "prototype source/graph/uncertainty/answer-isolation regressions: PASS\n",
+    "stderr": ""
+  },
+  {
+    "check": "tests/occurrence_history_test.py",
+    "exit_code": 0,
+    "seconds": 0.107,
+    "stdout": "occurrence/history identity, lineage and answer-isolation regressions: PASS\n",
+    "stderr": ""
+  },
+  {
+    "check": "targeted coverage thresholds",
+    "exit_code": 0,
+    "stdout": "fixtures: 82\noverall touched: 81.0%\noverall covered: 73.0%\nsemantic_cells: touched 100.0%, covered 100.0%, gaps 0, thin 0\nfailure_classes: touched 100.0%, covered 100.0%, gaps 0, thin 0\nbearer_families: touched 85.7%, covered 78.6%, gaps 2, thin 1\nuncertainty_states: touched 100.0%, covered 100.0%, gaps 0, thin 0\ncontext_scopes: touched 87.5%, covered 87.5%, gaps 1, thin 0\ntemporal_modes: touched 71.4%, covered 42.9%, gaps 2, thin 2\ncorruption_modes: touched 16.7%, covered 8.3%, gaps 10, thin 1\nprovenance_requirements: touched 100.0%, covered 70.0%, gaps 0, thin 3\nsource_realism: touched 37.5%, covered 25.0%, gaps 5, thin 1\nmodalities: touched 55.6%, covered 33.3%, gaps 4, thin 2\nsymbol_depth: touched 100.0%, covered 100.0%, gaps 0, thin 0\nsymbol_dilation_radii: touched 100.0%, covered 100.0%, gaps 0, thin 0\nreports: coverage/coverage-report.json, coverage/coverage-report.md, coverage/coverage-matrix.csv\n",
+    "stderr": ""
+  }
+]

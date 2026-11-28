@@ -1,0 +1,50 @@
+{
+  "batch": "prior_object_backreference_context",
+  "status": "PASS",
+  "baseline": {
+    "working_version": "0.2.3",
+    "stage": "after fence family",
+    "passed": 69,
+    "failed": 13,
+    "fixture_count": 82,
+    "pass_pct": 84.1
+  },
+  "successor": {
+    "working_version": "0.2.3",
+    "stage": "after backreference family",
+    "passed": 71,
+    "failed": 11,
+    "fixture_count": 82,
+    "pass_pct": 86.6
+  },
+  "newly_passing": ["SYM-024", "SYM-037"],
+  "previously_passing_regressions": [],
+  "fixtures_added": 0,
+  "fixtures_modified": 0,
+  "governing_rule": "A backreference role requires its declared context and a preceding applicable referent; the marker is not independently treated as literal payload or an executable substitution result.",
+  "occurrence_result": {
+    "SYM-024": "one exact-span SUB1 occurrence bound to the first prior symbol V",
+    "SYM-037": "one exact-span backslash-one occurrence bound to preceding capture group 1"
+  },
+  "checks": [
+    {"name": "tests/self_test.py", "exit_code": 0},
+    {"name": "tests/coverage_test.py", "exit_code": 0},
+    {"name": "tests/symbol_depth_test.py", "exit_code": 0},
+    {"name": "tests/minimal_engine_test.py", "exit_code": 0},
+    {"name": "tests/prototype_contract_test.py", "exit_code": 0},
+    {"name": "tests/occurrence_history_test.py", "exit_code": 0},
+    {"name": "tests/equality_family_test.py", "exit_code": 0},
+    {"name": "tests/tilde_family_test.py", "exit_code": 0},
+    {"name": "tests/circle_family_test.py", "exit_code": 0},
+    {"name": "tests/attachment_family_test.py", "exit_code": 0},
+    {"name": "tests/fence_family_test.py", "exit_code": 0},
+    {"name": "tests/backreference_family_test.py", "exit_code": 0},
+    {"name": "runner/analyze_coverage.py --check --require-targets", "exit_code": 0},
+    {"name": "engine/benchmark.py", "exit_code": 0}
+  ],
+  "remaining_failures": [
+    "SYM-009", "SYM-023", "SYM-034", "SYM-035", "SYM-036", "SYM-038",
+    "WB-003", "WB-012", "WB-013", "WB-014", "WB-019"
+  ],
+  "boundary": "This is a bounded synthetic reference-resolution regression result, not a regex engine, substitution runtime, pattern matcher, or execution result."
+}

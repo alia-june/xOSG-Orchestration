@@ -1,0 +1,3672 @@
+{
+  "engine": "semantic-symbol-interpreter/0.2.4",
+  "fixture_count": 94,
+  "passed": 82,
+  "failed": 12,
+  "pass_pct": 87.2,
+  "results": [
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-001",
+      "pass": false,
+      "missing_required": [
+        "historical:OPEN",
+        "current_text:CLOSED",
+        "supersession:T1->T0",
+        "message_effective:CLOSED",
+        "temporal_frame:T0",
+        "temporal_frame:T1",
+        "history:OPEN retained"
+      ],
+      "missing_required_claims": [
+        "historical:OPEN",
+        "current_text:CLOSED",
+        "supersession:T1->T0",
+        "message_effective:CLOSED"
+      ],
+      "missing_required_provenance": [
+        "temporal_frame:T0",
+        "temporal_frame:T1",
+        "history:OPEN retained"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.0,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-001.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-002",
+      "pass": false,
+      "missing_required": [
+        "historical:OPEN",
+        "observed:CLOSED",
+        "temporal_frame:T0",
+        "temporal_frame:T1"
+      ],
+      "missing_required_claims": [
+        "historical:OPEN",
+        "observed:CLOSED"
+      ],
+      "missing_required_provenance": [
+        "temporal_frame:T0",
+        "temporal_frame:T1"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [
+        "effective_state:UNRESOLVED"
+      ],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.0,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 0.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 0.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-002.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-003",
+      "pass": false,
+      "missing_required": [
+        "frame:NORTH",
+        "frame:PLATFORM",
+        "frame:CLOSED",
+        "sequence:1->2->3",
+        "message:NORTH PLATFORM CLOSED",
+        "temporal_frame:1",
+        "temporal_frame:2",
+        "temporal_frame:3"
+      ],
+      "missing_required_claims": [
+        "frame:NORTH",
+        "frame:PLATFORM",
+        "frame:CLOSED",
+        "sequence:1->2->3",
+        "message:NORTH PLATFORM CLOSED"
+      ],
+      "missing_required_provenance": [
+        "temporal_frame:1",
+        "temporal_frame:2",
+        "temporal_frame:3"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.0,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-003.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-004",
+      "pass": false,
+      "missing_required": [
+        "frame_fragment:PLATFORM",
+        "temporal_frame:observed fragment"
+      ],
+      "missing_required_claims": [
+        "frame_fragment:PLATFORM"
+      ],
+      "missing_required_provenance": [
+        "temporal_frame:observed fragment"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [
+        "preceding_frames:UNKNOWN",
+        "following_frames:UNKNOWN"
+      ],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.0,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 0.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 0.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-004.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-005",
+      "pass": false,
+      "missing_required": [
+        "node:1 MIX",
+        "node:2 HEAT",
+        "node:3 SERVE",
+        "reading_order:1->2->3",
+        "message:MIX then HEAT then SERVE",
+        "reading_order_dependency:explicit ORDER line"
+      ],
+      "missing_required_claims": [
+        "node:1 MIX",
+        "node:2 HEAT",
+        "node:3 SERVE",
+        "reading_order:1->2->3",
+        "message:MIX then HEAT then SERVE"
+      ],
+      "missing_required_provenance": [
+        "reading_order_dependency:explicit ORDER line"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.0,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-005.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-006",
+      "pass": false,
+      "missing_required": [
+        "node:1 MIX",
+        "node:2 HEAT",
+        "node:3 SERVE",
+        "reading_order_candidate:1->2->3",
+        "reading_order_candidate:3->2->1",
+        "reading_order_dependency:numbering",
+        "reading_order_dependency:arrows"
+      ],
+      "missing_required_claims": [
+        "node:1 MIX",
+        "node:2 HEAT",
+        "node:3 SERVE",
+        "reading_order_candidate:1->2->3",
+        "reading_order_candidate:3->2->1"
+      ],
+      "missing_required_provenance": [
+        "reading_order_dependency:numbering",
+        "reading_order_dependency:arrows"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [
+        "reading_order:CONFLICTED"
+      ],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.0,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 0.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 0.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-006.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-007",
+      "pass": false,
+      "missing_required": [
+        "observed:CODE A?7",
+        "reconstruction:CODE AB7",
+        "reconstruction_marked_generated:CODE AB7"
+      ],
+      "missing_required_claims": [
+        "observed:CODE A?7",
+        "reconstruction:CODE AB7"
+      ],
+      "missing_required_provenance": [
+        "reconstruction_marked_generated:CODE AB7"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [
+        "missing_character:UNKNOWN"
+      ],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.0,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 0.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 0.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-007.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-008",
+      "pass": false,
+      "missing_required": [
+        "observed:CODE AB7",
+        "message:code is AB7",
+        "source_span:CODE AB7"
+      ],
+      "missing_required_claims": [
+        "observed:CODE AB7",
+        "message:code is AB7"
+      ],
+      "missing_required_provenance": [
+        "source_span:CODE AB7"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.0,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-008.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-009",
+      "pass": false,
+      "missing_required": [
+        "condition:ALARM ACTIVE",
+        "source_span:conditional rule"
+      ],
+      "missing_required_claims": [
+        "condition:ALARM ACTIVE"
+      ],
+      "missing_required_provenance": [
+        "source_span:conditional rule"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.5,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-009.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-010",
+      "pass": false,
+      "missing_required": [
+        "condition:ALARM ACTIVE",
+        "source_span:conditional rule"
+      ],
+      "missing_required_claims": [
+        "condition:ALARM ACTIVE"
+      ],
+      "missing_required_provenance": [
+        "source_span:conditional rule"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.75,
+        "required_provenance_recall": 0.5,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-010.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-011",
+      "pass": false,
+      "missing_required": [
+        "bearer:A",
+        "instruction:USE ROUTE BLUE",
+        "message_effective:USE ROUTE BLUE",
+        "bearer:A supplies instruction"
+      ],
+      "missing_required_claims": [
+        "bearer:A",
+        "instruction:USE ROUTE BLUE",
+        "message_effective:USE ROUTE BLUE"
+      ],
+      "missing_required_provenance": [
+        "bearer:A supplies instruction"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.0,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-011.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "NFX-012",
+      "pass": false,
+      "missing_required": [
+        "bearer:A",
+        "bearer:B",
+        "instruction:USE ROUTE BLUE",
+        "revocation:DO NOT USE ROUTE BLUE",
+        "relation:B->A",
+        "message_effective:DO NOT USE ROUTE BLUE",
+        "bearer:A supplies instruction",
+        "bearer:B supplies revocation",
+        "bearer_set_dependency:B->A",
+        "history:USE ROUTE BLUE retained"
+      ],
+      "missing_required_claims": [
+        "bearer:A",
+        "bearer:B",
+        "instruction:USE ROUTE BLUE",
+        "revocation:DO NOT USE ROUTE BLUE",
+        "relation:B->A",
+        "message_effective:DO NOT USE ROUTE BLUE"
+      ],
+      "missing_required_provenance": [
+        "bearer:A supplies instruction",
+        "bearer:B supplies revocation",
+        "bearer_set_dependency:B->A",
+        "history:USE ROUTE BLUE retained"
+      ],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 0.0,
+        "required_provenance_recall": 0.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "nfx-012.json",
+      "validator_exit_code": 1,
+      "failure_stage": "grading",
+      "failure_kind": "semantic_failure"
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-001",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-001.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-002",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-002.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-003",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-003.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-004",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-004.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-005",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-005.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-006",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-006.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-007",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-007.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-008",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-008.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-009",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-009.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-010",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-010.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-011",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-011.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-012",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-012.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-013",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-013.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-014",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-014.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-015",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-015.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-016",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-016.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-017",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-017.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-018",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-018.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-019",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-019.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-020",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-020.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-021",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-021.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-022",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-022.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-023",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-023.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-024",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-024.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-025",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-025.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-026",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-026.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-027",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-027.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-028",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-028.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-029",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-029.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-030",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-030.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-031",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-031.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-032",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-032.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-033",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-033.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-034",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-034.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-035",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-035.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-036",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-036.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-037",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-037.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "SYM-038",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "sym-038.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-001",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-001.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-002",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-002.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-003",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-003.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-004",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-004.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-005",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-005.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-006",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-006.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-007",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-007.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-008",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-008.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-009",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-009.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-010",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-010.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-011",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-011.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-012",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-012.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-013",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-013.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-014",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-014.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-015",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-015.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-016",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-016.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-017",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-017.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-018",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-018.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-019",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-019.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-020",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-020.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-021",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-021.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-022",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-022.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-023",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-023.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-024",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-024.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-025",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-025.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-026",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-026.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-027",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-027.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-028",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-028.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-029",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-029.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-030",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-030.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-031",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-031.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-032",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-032.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-033",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-033.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-034",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-034.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-035",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-035.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-036",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-036.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-037",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-037.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-038",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-038.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-039",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-039.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-040",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-040.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-041",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-041.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-042",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-042.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-043",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-043.json",
+      "validator_exit_code": 0
+    },
+    {
+      "document_type": "candidate_result",
+      "source": "candidate.json",
+      "fixture_id": "WB-044",
+      "pass": true,
+      "missing_required": [],
+      "missing_required_claims": [],
+      "missing_required_provenance": [],
+      "misclassified_required": [],
+      "forbidden_present": [],
+      "missing_required_unknowns": [],
+      "invariant_failures": [],
+      "duplicate_input_values": {
+        "claims": [],
+        "unknowns": [],
+        "provenance": []
+      },
+      "verification": {
+        "evidence_mode": "structured_verified",
+        "structured_trace_present": true,
+        "structural_verification": "PASS",
+        "invariants": "STRUCTURALLY_VERIFIED"
+      },
+      "scores": {
+        "required_claim_recall": 1.0,
+        "required_provenance_recall": 1.0,
+        "required_unknown_recall": 1.0,
+        "overreach_count": 0,
+        "ambiguity_retention": 1.0,
+        "provenance_completeness": 1.0,
+        "source_preservation": 1.0,
+        "declared_provenance_completeness": 1.0,
+        "declared_source_preservation": 1.0
+      },
+      "fixture_file": "wb-044.json",
+      "validator_exit_code": 0
+    }
+  ]
+}
