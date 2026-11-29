@@ -10,14 +10,29 @@
 
 ```mermaid
 flowchart TD
-  C["xOSG-1 Operations Contract<br/>Define authority, constraints and gates"]
-  O["xOSG-Orchestration · this repository<br/>Review bounded components and preserve evidence"]
-  I["Future instrumentation · es-xOSG-9<br/>Implement controls and verify observable behavior"]
-  C -->|"sets the rules"| O
-  O -.->|"research informs implementation"| I
+  C["xOSG-1 Operations Contract: rules and authority"]
+  O["Orchestration research: coordinate bounded components"]
+  G["Production Gate: constraints and recovery research"]
+  S["SemioTrace: separate interpretation experiment"]
+  E{"What does the evidence support?"}
+  H["Record the gap; revisit only with new evidence"]
+  I["Future instrumentation: es-xOSG-9"]
+  V["Test observed behavior against the contract"]
+  C -->|"sets the boundary"| O
+  O -->|"reviews proposed controls"| G
+  O -->|"reviews candidate evidence"| S
+  G --> E
+  S --> E
+  E -->|"missing or inconclusive"| H
+  H -.->|"new evidence can reopen review"| O
+  E -.->|"bounded finding may inform"| I
+  I --> V
+  C -.->|"defines what to verify"| V
 ```
 
-The contract specifies what may happen and under whose authority. Orchestration works out how to coordinate bounded components under those constraints, with generative AI as a last resort. Instrumentation is separate work: wire controls into an actual implementation, observe its behavior, and verify that behavior against the contract. The diagram is a development map, not the gate-clearance sequence or a deployed pipeline. Instrumentation would not, by itself, authorize production.
+The two research branches are independently reviewed; the shared question is a review lens, not a data connection between them. **Production Gate** asks whether proposed controls, recovery and containment have adequate support. **SemioTrace** asks what a synthetic bearer supports without selecting a lexical meaning or granting execution authority. The Orchestrator gives declared rules, evidence, bounded methods and permitted tools priority; generative synthesis is a last resort and yields a candidate for review.
+
+The dotted routes show contingent relationships. A bounded finding can inform later implementation, while a gap stays open unless new evidence warrants another pass. The diagram does not depict gate clearance. Actual instrumentation would need observable behavior checked against the contract; even a successful check would not clear Alpha-Lock or authorize production. Neither instrumentation nor its operational verification is established.
 
 Here, **Production Gate** supplies proposed controls, recovery research and open proof obligations. **SemioTrace** is an independent synthetic-text prototype that preserves competing readings and their evidence. Its lexical-evidence stage does not pick a meaning or grant execution authority. It is not wired into the gate.
 
