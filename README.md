@@ -4,81 +4,89 @@
 [![Instrumentation: Not established](https://img.shields.io/badge/instrumentation-not%20established-475569)](ONE-SHOT.md)
 [![Alpha-Lock: Not cleared](https://img.shields.io/badge/Alpha--Lock-not%20cleared-b45309)](production%20gate/LOCK_AND_DECISIONS.md)
 
-**Orchestration is the step between specifying the rules and building a system that can enforce and demonstrate them.** This repository is the research integration surface for that step. It brings proposed controls and bounded prototypes into review while leaving their evidence and authority separate. The instrumented realization would be named `es-xOSG-9` only once it exists. Instrumentation is not established, and Alpha-Lock is not cleared.
+**The contract says what must hold. Orchestration organizes the work and evidence needed to test those claims. Instrumentation would show what a running implementation actually did.** This repository covers the middle step: approval-gated research integration. It does not wire the prototypes together or establish a single operating system.
 
-## Where this fits in xOSG
+> [!IMPORTANT]
+> **Research publication only.** Operational instrumentation is not established, Production Gate remains locked, and Alpha-Lock has not cleared. Admitting a component to this repository is not permission to deploy or run an external effect.
+
+## Pick a reading route
+
+| If your question is… | Start with | What you can learn |
+| --- | --- | --- |
+| What did this project set out to do? | [One-shot reading edition](ONE-SHOT.md) | How the contract, proposed controls, and separate interpretation prototype fit into the research. |
+| What would have to be proved? | [Production Gate](production%20gate/README.md) → [Proofs and UNKNOWNs](production%20gate/PROOFS_AND_UNKNOWNS.md) | The proposed controls, open obligations, and limits of the records. |
+| What does a bounded interpretation look like? | [SemioTrace walkthrough](semiotrace/HOW_TO.md) | How synthetic examples separate observed evidence from candidate readings. |
+| What was approved for publication? | [Publication events](PUBLICATION_EVENTS.md) → [PG-RDG-01 publication review](production%20gate/PUBLICATION_REVIEW.md) | What was admitted, what was checked, and what was not authorized. |
+
+## 1. Place orchestration in the larger system
 
 ```mermaid
 flowchart TD
-  C["xOSG-1 Operations Contract: rules and authority"]
-  O["Orchestration research: coordinate bounded components"]
-  G["Production Gate: constraints and recovery research"]
-  S["SemioTrace: separate interpretation experiment"]
-  E{"What does the evidence support?"}
-  H["Record the gap; revisit only with new evidence"]
-  I["Future instrumentation: es-xOSG-9"]
-  V["Test observed behavior against the contract"]
-  C -->|"sets the boundary"| O
-  O -->|"reviews proposed controls"| G
-  O -->|"reviews candidate evidence"| S
-  G --> E
-  S --> E
-  E -->|"missing or inconclusive"| H
-  H -.->|"new evidence can reopen review"| O
-  E -.->|"bounded finding may inform"| I
-  I --> V
-  C -.->|"defines what to verify"| V
+  accTitle: From contract through research to possible instrumentation
+  accDescr: The xOSG-1 contract frames two separate research tracks. Their findings may inform a future realization, but there is no runtime connection or gate clearance.
+  C["xOSG-1 Operations Contract<br/>Rules, authority and constraints"]
+  O["xOSG Orchestration<br/>Organize scoped research and evidence"]
+  G["Production Gate<br/>Controls, recovery, open proofs"]
+  S["SemioTrace<br/>Bounded synthetic interpretation"]
+  I["Future es-xOSG-9<br/>Instrumentation not established"]
+  V["Compare observed behavior<br/>against the contract"]
+  C -->|"sets the questions"| O
+  O -->|"reviews controls"| G
+  O -->|"reviews interpretation evidence"| S
+  G -.->|"bounded findings may inform"| I
+  S -.->|"bounded findings may inform"| I
+  I -.->|"would need observable evidence"| V
+  C -.->|"defines the comparison"| V
 ```
 
-The two research branches are independently reviewed; the shared question is a review lens, not a data connection between them. **Production Gate** asks whether proposed controls, recovery and containment have adequate support. **SemioTrace** asks what a synthetic bearer supports without selecting a lexical meaning or granting execution authority. The Orchestrator gives declared rules, evidence, bounded methods and permitted tools priority; generative synthesis is a last resort and yields a candidate for review.
+The two tracks are independent; neither supplies runtime input or authority to the other. Within the proposed Orchestrator design, declared rules, evidence, deterministic methods, bounded heuristics, and permitted tools precede generative synthesis. Synthesis is a last resort for producing a candidate, not a source of authority. The name `es-xOSG-9` is reserved for an instrumented realization **if established**. The dotted lines do not show a delivery schedule, integration, or gate clearance.
 
-The dotted routes show contingent relationships. A bounded finding can inform later implementation, while a gap stays open unless new evidence warrants another pass. The diagram does not depict gate clearance. Actual instrumentation would need observable behavior checked against the contract; even a successful check would not clear Alpha-Lock or authorize production. Neither instrumentation nor its operational verification is established.
+## 2. Review a claim before carrying it forward
 
-Here, **Production Gate** supplies proposed controls, recovery research and open proof obligations. **SemioTrace** is an independent synthetic-text prototype that preserves competing readings and their evidence. Its lexical-evidence stage does not pick a meaning or grant execution authority. It is not wired into the gate.
+```mermaid
+flowchart TD
+  accTitle: How a claim moves through evidence review
+  accDescr: A missing or conflicting record keeps the claim open. Supported evidence produces only a scoped finding. A new material record can reopen review.
+  A["Name the claim, revision and boundary"]
+  E{"Does the cited evidence<br/>support that exact claim?"}
+  H["Keep the gap open<br/>Record what is missing or conflicting"]
+  B["Keep only the supported finding<br/>Record scope and exclusions"]
+  R["New evidence or material change"]
+  A --> E
+  E -->|"no or unknown"| H
+  E -->|"within the examined scope"| B
+  H -.-> R
+  B -.->|"revise if a premise changes"| R
+  R -->|"reassess affected claims"| A
+```
 
-## Start here
+**Worked example:** the [SemioTrace walkthrough](semiotrace/HOW_TO.md) contrasts WB-021, which includes a separate observed `ALARM ACTIVE` line, with WB-031, which contains those words only inside a conditional. The pair helps test whether supplied text supports a distinction the prototype is meant to preserve. It does not show that a real alarm activated, that an instruction had authority, or that an operational control fired. Use the [proof register](production%20gate/PROOFS_AND_UNKNOWNS.md) the same way: carry forward a bounded result and keep unsupported obligations open.
 
-| If you want to… | Read |
-| --- | --- |
-| Read the repository in one sitting | [One-shot reading edition](ONE-SHOT.md) |
-| Inspect the proposed gates, recovery research and open proofs | [Production Gate](production%20gate/README.md) |
-| Run a local synthetic-text example | [SemioTrace walkthrough](semiotrace/HOW_TO.md) |
-| Check what publication actually established | [Publication events](PUBLICATION_EVENTS.md) |
+## 3. Keep publication, assurance, and permission separate
 
-This repository is an approval-gated integration surface for independently
-bounded xOSG research prototypes.
+```mermaid
+flowchart TD
+  accTitle: Publication does not grant operational release
+  accDescr: An approved pull request can establish repository placement. Integrity checks, independent assurance, and runtime authorization require separate evidence.
+  P["Component branch and reviewed PR"]
+  M["Repository placement"]
+  H["Integrity evidence<br/>Which bytes were published?"]
+  T["Independent assurance<br/>Which claims were independently checked?"]
+  A["Runtime authorization<br/>Which exact effect is permitted?"]
+  P --> M
+  M -.->|"separate question"| H
+  M -.->|"separate question"| T
+  M -.->|"not granted by publication"| A
+```
 
-Each admitted component retains its own scope, architecture, validation,
-provenance, uncertainty, and limitation statements. Placement here does not
-turn separate prototypes into a single operating system, establish production
-readiness, or authorize deployment.
+A component admission records its source boundary and revision, validation evidence, provenance, uncertainties, and limitations. Keep publication approval separate from byte identity, independent review, and operational clearance. The [publication ledger](PUBLICATION_EVENTS.md) is the place to verify those distinctions, including which reviews were not recorded.
 
-## Admission workflow
+## Research components
 
-Components enter through a dedicated branch and reviewed pull request. An
-admission should identify its source boundary, preserve relevant provenance,
-state its validation evidence, and avoid claims beyond what that evidence
-supports.
+### [Production Gate | PG-RDG-01](production%20gate/README.md)
 
-## Components
+A preserved research snapshot of the xOSG-1 Operations Contract, proposed interlocking controls, recovery experiments, and recursive development. It includes the governing synthesis, lock and decision ledger, proof and UNKNOWN register, reproducibility index, and 14 preserved research archives. The publication record reports 11 proof obligations and 14 UNKNOWNs still open. Earlier publication-held or no-write statuses inside the immutable snapshot describe its preparation; the later [publication event](PUBLICATION_EVENTS.md) records admission without altering those records. No new license was assigned by that intake.
 
-- **[Production Gate - PG-RDG-01](production%20gate/README.md)** - Research snapshot of the xOSG-1 Operations Contract, interlocking controls, recovery experiments and conceptual recursive development. Includes the governing synthesis, decision/lock ledger, proof and UNKNOWN register, reproducibility index and 14 preserved research archives.
+### [SemioTrace v0.2.4](semiotrace/README.md)
 
-This is research publication, not deployment or operational instrumentation. The documented production gate remains locked, Alpha-Lock remains uncleared, and all eleven proof obligations and fourteen UNKNOWNs remain open. Earlier candidate statements such as publication held or no repository write are retained inside the immutable snapshot as historical preparation status; this directory entry records its publication.
-
-Start with the [proofs and unknowns](production%20gate/PROOFS_AND_UNKNOWNS.md) and [publication review](production%20gate/PUBLICATION_REVIEW.md) before relying on the historical results. No new license is assigned by this intake. [Publication event and approval boundaries](PUBLICATION_EVENTS.md).
-
-### [SemioTrace](semiotrace/)
-
-SemioTrace v0.2.4 is an implementation-neutral research prototype for
-constructing provenance-bearing candidate interpretations from synthetic text
-bearers. It preserves whole-bearer context, alternatives, uncertainty, and
-evidence dependencies across candidate symbols, signs, messages, and
-implications. An optional lexical-evidence stage is kept separate from the base
-interpretation result.
-
-Its included harness exercises a synthetic fixture corpus, adversarial
-uncertainty states, loose/fuzzy mutations, and bounded exhaustion cases. Those
-tests establish behavior only within their declared fixtures and invariants;
-they do not establish OCR, visual perception, general document understanding,
-or real-world semantic correctness.
+An implementation-neutral research prototype for producing provenance-bearing interpretations of supplied synthetic text. It retains whole-bearer context, competing readings, uncertainty, and evidence dependencies. The optional lexical-evidence stage is separate and does not select a meaning or grant execution authority. The included harness exercises declared synthetic fixtures, uncertainty cases, fuzzy mutations, and bounded exhaustion. Those results do not establish OCR, perception, general document understanding, or real-world semantic correctness.
