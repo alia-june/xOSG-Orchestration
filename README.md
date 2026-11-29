@@ -1,5 +1,24 @@
 # xOSG Orchestration
 
+> **Two research tracks: governing effects and interpreting evidence.**  
+> Production Gate records the proposed controls for admitting a bounded effect. SemioTrace runs a synthetic-text interpreter that preserves competing readings and their evidence. The projects are not wired together. Alpha-Lock is not cleared.
+
+| Start here if you want to… | Read |
+| --- | --- |
+| Read the whole repository in one sitting | [One-shot reading edition](ONE-SHOT.md) |
+| Inspect the proposed gates, recovery research and open proofs | [Production Gate](production%20gate/README.md) |
+| Run a local synthetic-text example | [SemioTrace walkthrough](semiotrace/HOW_TO.md) |
+| Check what publication actually established | [Publication events](PUBLICATION_EVENTS.md) |
+
+```mermaid
+flowchart TD
+  R[xOSG-Orchestration research]
+  R --> G[Production Gate: proposed controls and recovery research]
+  R --> S[SemioTrace: bounded interpretation and evidence]
+```
+
+*Reading map: the branches are independent components, not a runtime pipeline.*
+
 This repository is an approval-gated integration surface for independently
 bounded xOSG research prototypes.
 
