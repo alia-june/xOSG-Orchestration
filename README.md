@@ -1,23 +1,34 @@
 # xOSG Orchestration
 
-> **Two research tracks: governing effects and interpreting evidence.**  
-> Production Gate records the proposed controls for admitting a bounded effect. SemioTrace runs a synthetic-text interpreter that preserves competing readings and their evidence. The projects are not wired together. Alpha-Lock is not cleared.
+[![Status: Research integration](https://img.shields.io/badge/status-research%20integration-2563eb)](PUBLICATION_EVENTS.md)
+[![Instrumentation: Not established](https://img.shields.io/badge/instrumentation-not%20established-475569)](ONE-SHOT.md)
+[![Alpha-Lock: Not cleared](https://img.shields.io/badge/Alpha--Lock-not%20cleared-b45309)](production%20gate/LOCK_AND_DECISIONS.md)
 
-| Start here if you want to… | Read |
-| --- | --- |
-| Read the whole repository in one sitting | [One-shot reading edition](ONE-SHOT.md) |
-| Inspect the proposed gates, recovery research and open proofs | [Production Gate](production%20gate/README.md) |
-| Run a local synthetic-text example | [SemioTrace walkthrough](semiotrace/HOW_TO.md) |
-| Check what publication actually established | [Publication events](PUBLICATION_EVENTS.md) |
+**Orchestration is the step between specifying the rules and building a system that can enforce and demonstrate them.** This repository is the research integration surface for that step. It brings proposed controls and bounded prototypes into review while leaving their evidence and authority separate. The instrumented realization would be named `es-xOSG-9` only once it exists. Instrumentation is not established, and Alpha-Lock is not cleared.
+
+## Where this fits in xOSG
 
 ```mermaid
 flowchart TD
-  R[xOSG-Orchestration research]
-  R --> G[Production Gate: proposed controls and recovery research]
-  R --> S[SemioTrace: bounded interpretation and evidence]
+  C["xOSG-1 Operations Contract<br/>Define authority, constraints and gates"]
+  O["xOSG-Orchestration · this repository<br/>Review bounded components and preserve evidence"]
+  I["Future instrumentation · es-xOSG-9<br/>Implement controls and verify observable behavior"]
+  C -->|"sets the rules"| O
+  O -.->|"research informs implementation"| I
 ```
 
-*Reading map: the branches are independent components, not a runtime pipeline.*
+The contract specifies what may happen and under whose authority. Orchestration works out how to coordinate bounded components under those constraints, with generative AI as a last resort. Instrumentation is separate work: wire controls into an actual implementation, observe its behavior, and verify that behavior against the contract. The diagram is a development map, not the gate-clearance sequence or a deployed pipeline. Instrumentation would not, by itself, authorize production.
+
+Here, **Production Gate** supplies proposed controls, recovery research and open proof obligations. **SemioTrace** is an independent synthetic-text prototype that preserves competing readings and their evidence. Its lexical-evidence stage does not pick a meaning or grant execution authority. It is not wired into the gate.
+
+## Start here
+
+| If you want to… | Read |
+| --- | --- |
+| Read the repository in one sitting | [One-shot reading edition](ONE-SHOT.md) |
+| Inspect the proposed gates, recovery research and open proofs | [Production Gate](production%20gate/README.md) |
+| Run a local synthetic-text example | [SemioTrace walkthrough](semiotrace/HOW_TO.md) |
+| Check what publication actually established | [Publication events](PUBLICATION_EVENTS.md) |
 
 This repository is an approval-gated integration surface for independently
 bounded xOSG research prototypes.
