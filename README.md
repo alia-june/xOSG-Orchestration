@@ -17,6 +17,7 @@
 | What would have to be proved? | [Production Gate](production%20gate/README.md) → [Proofs and UNKNOWNs](production%20gate/PROOFS_AND_UNKNOWNS.md) | The proposed controls, open obligations, and limits of the records. |
 | What does a bounded interpretation look like? | [SemioTrace walkthrough](semiotrace/HOW_TO.md) | How synthetic examples separate observed evidence from candidate readings. |
 | What was approved for publication? | [Publication events](PUBLICATION_EVENTS.md) → [PG-RDG-01 publication review](production%20gate/PUBLICATION_REVIEW.md) | What was admitted, what was checked, and what was not authorized. |
+| How do I retrieve the gate build inputs? | [Gate retrieval kit](build-inputs/README.md) | Download the pinned research sources and verify their integrity; no operational release. |
 
 ## 1. Place orchestration in the larger system
 
