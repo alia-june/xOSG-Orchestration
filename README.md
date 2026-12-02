@@ -1,5 +1,7 @@
 # xOSG Orchestration
 
+**Public discovery:** [Research directory](https://alia-june.github.io/research.html#orchestration) · [Machine index](https://alia-june.github.io/machine.html) · [Component map](https://alia-june.github.io/repositories/xosg-orchestration/index.json). Reference-only navigation; no execution or production authority.
+
 [![Status: Research integration](https://img.shields.io/badge/status-research%20integration-2563eb)](PUBLICATION_EVENTS.md)
 [![Instrumentation: Not established](https://img.shields.io/badge/instrumentation-not%20established-475569)](ONE-SHOT.md)
 [![Alpha-Lock: Not cleared](https://img.shields.io/badge/Alpha--Lock-not%20cleared-b45309)](production%20gate/LOCK_AND_DECISIONS.md)
