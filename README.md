@@ -1,3 +1,5 @@
+# System Research Integration and Evidence Orchestration
+
 # xOSG Orchestration
 
 **Public discovery:** [Research directory](https://alia-june.github.io/research.html#orchestration) · [Machine index](https://alia-june.github.io/machine.html) · [Component map](https://alia-june.github.io/repositories/xosg-orchestration/index.json). Reference-only navigation; no execution or production authority.
